@@ -1,0 +1,8 @@
+{
+  "_como_usar": "Coloque aqui preços de fontes que o robô não consegue ler sozinho (Painel do Café, Painel do Produtor, Cooabriel, seu comprador). produto: conilon, arabica, pimenta ou cacau. valor em R$ por saca (café) ou por kg (pimenta e cacau). data no formato dd/mm/aaaa. Cada preço vale por 7 dias e depois sai da média sozinho.",
+  "fontes": [
+    {"produto": "conilon", "nome": "Painel do Café", "obs": "Indicador conilon 7/8", "valor": 873, "data": "01/12/2026"},
+    {"produto": "arabica", "nome": "Painel do Café", "obs": "Indicador arábica rio", "valor": 1121, "data": "01/12/2026"},
+    {"produto": "pimenta", "nome": "Cooabriel", "obs": "Pimenta-preta ASTA", "valor": 26.00, "data": "26/11/2026"}
+  ]
+}
