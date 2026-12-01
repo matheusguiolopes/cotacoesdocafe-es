@@ -1,11 +1,11 @@
 {
- "atualizadoEm": "2026-12-01T12:59:45Z",
+ "atualizadoEm": "2026-12-01T13:08:17Z",
  "dolar": {
-  "data": "01/12 08:40",
-  "fonte": "Trading Economics (USD/BRL)",
-  "valor": 5.5683,
-  "var": -0.08,
-  "fechAnterior": 5.5727
+  "valor": 5.5595,
+  "var": -0.16,
+  "fonte": "Yahoo Finance (USD/BRL)",
+  "data": "01/12 10:08",
+  "fechAnterior": 5.5685
  },
  "produtos": [
   {
@@ -14,8 +14,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 844.33,
-    "var": 0.28,
+    "valor": 842.0,
+    "var": -0.28,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
@@ -26,11 +26,18 @@
       "usada": true
      },
      {
-      "data": "30/11/2026",
       "nome": "CCCV",
-      "obs": "Vitória, tipo 7/8",
+      "obs": "Vitória, tipo 7/8 (via Campo Vivo)",
+      "valor": 825.0,
+      "data": "01/12/2026",
+      "usada": true
+     },
+     {
+      "data": "30/11/2026",
+      "nome": "Cooabriel",
+      "obs": "São Gabriel da Palha, tipo 7 (mesmo valor de outra fonte, não contado duas vezes)",
       "usada": true,
-      "valor": 825
+      "valor": 835
      },
      {
       "nome": "Painel do Café",
@@ -47,30 +54,23 @@
       "usada": false,
       "valor": 875.94,
       "ref": true
-     },
-     {
-      "data": "30/11/2026",
-      "nome": "Cooabriel",
-      "obs": "São Gabriel da Palha, tipo 7 (mesmo valor de outra fonte, não contado duas vezes)",
-      "usada": false,
-      "valor": 835
      }
     ],
     "ref": {
-     "bolsa": 2982,
-     "dolar": 5.5727,
+     "bolsa": 2922.97,
+     "dolar": 5.5685,
      "quando": "01/12"
     }
    },
    "bolsa": {
-    "casas": 0,
-    "data": "01/12 08:41",
-    "emReais": 994.94,
-    "nome": "Robusta Londres (jan/27)",
+    "nome": "Robusta Londres (mar/27)",
     "unidade": "US$/t",
-    "valor": 2978,
-    "var": -0.13,
-    "fechAnterior": 2982
+    "casas": 0,
+    "valor": 2937.0,
+    "fechAnterior": 2922.97,
+    "var": 0.48,
+    "data": "30/11",
+    "emReais": 979.7
    }
   },
   {
@@ -84,18 +84,18 @@
     "praca": "Vitória",
     "fontes": [
      {
-      "data": "01/12/2026",
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "usada": true,
-      "valor": 1135
+      "valor": 1135.0,
+      "data": "01/12/2026",
+      "usada": true
      },
      {
-      "data": "30/11/2026",
       "nome": "CCCV (via Campo Vivo)",
       "obs": "Arábica bebida rio, Vitória",
-      "usada": true,
-      "valor": 1123
+      "valor": 1123.0,
+      "data": "30/11/2026",
+      "usada": true
      },
      {
       "nome": "Painel do Café",
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 267.15,
-    "fechAnterior": 270.0,
-    "var": -1.06,
-    "data": "01/12 09:39",
-    "emReais": 1967.71
+    "valor": 267.3,
+    "fechAnterior": 268.2,
+    "var": -0.34,
+    "data": "01/12 09:48",
+    "emReais": 1965.71
    }
   },
   {
@@ -129,16 +129,16 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 25.13,
-    "var": -3.18,
+    "valor": 25.08,
+    "var": -0.2,
     "praca": "ES",
     "fontes": [
      {
-      "data": "30/11/2026",
       "nome": "Campo Vivo",
       "obs": "Pimenta-do-reino ES",
-      "usada": true,
-      "valor": 24.75
+      "valor": 24.75,
+      "data": "30/11/2026",
+      "usada": true
      },
      {
       "nome": "Cooabriel",
@@ -149,28 +149,28 @@
       "usada": true
      },
      {
-      "data": "01/12/2026",
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "usada": true,
-      "valor": 24.63
+      "valor": 24.48,
+      "data": "01/12/2026",
+      "usada": true
      }
     ],
     "ref": {
-     "bolsa": 5400,
-     "dolar": 5.5682,
-     "quando": "30/11"
+     "bolsa": 5400.0,
+     "dolar": 5.5685,
+     "quando": "01/12"
     }
    },
    "bolsa": {
-    "casas": 0,
-    "data": "20/11",
-    "emReais": 30.07,
     "nome": "Exportação Brasil ASTA (IPC)",
     "unidade": "US$/t",
-    "valor": 5400,
+    "casas": 0,
+    "valor": 5400.0,
     "var": -2.78,
-    "fechAnterior": 5400
+    "data": "20/11",
+    "fechAnterior": 5400.0,
+    "emReais": 30.02
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -233,28 +233,28 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5219.0,
-    "fechAnterior": 5434.0,
-    "var": -3.96,
-    "data": "01/12 09:39",
-    "emReais": 29.06
+    "valor": 5231.0,
+    "fechAnterior": 5193.0,
+    "var": 0.73,
+    "data": "01/12 09:48",
+    "emReais": 29.08
    }
   }
  ],
  "log": [
   "[ok]   Agrolink conilon: 1 valor(es)",
-  "[ok]   Agrolink ES (arábica rio): 0 valor(es)",
+  "[ok]   Agrolink ES (arábica rio): 1 valor(es)",
   "[ok]   Agrolink cacau: 3 valor(es)",
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
   "[ok]   Preço do Cacau: 1 valor(es)",
-  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 0 valor(es)",
-  "[ok]   Campo Vivo: 0 valor(es)",
-  "[erro] Dólar: HTTPError: HTTP Error 429: Too Many Requests",
-  "[erro] Bolsa Robusta Londres (jan/27) (Notícias Agrícolas): HTTPError: HTTP Error 403: Forbidden",
+  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
+  "[ok]   Campo Vivo: 3 valor(es)",
+  "[ok]   Dólar: 1 valor(es)",
+  "[ok]   Bolsa Robusta Londres (mar/27) (cotacaodocafe.com): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
-  "[ok]   IPC pimenta: 0 valor(es)",
+  "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
  ]
 }
