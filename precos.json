@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-01T18:53:43Z",
+ "atualizadoEm": "2026-12-01T20:58:54Z",
  "dolar": {
-  "valor": 5.5772,
-  "var": 0.16,
+  "valor": 5.5875,
+  "var": 0.34,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "01/12 15:53",
+  "data": "01/12 17:58",
   "fechAnterior": 5.5685
  },
  "produtos": [
@@ -20,9 +20,9 @@
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "26 praças do ES, tipo 7",
+      "obs": "15 praças do ES, tipo 7",
       "valor": 835.0,
-      "data": "30/11/2026",
+      "data": "01/12/2026",
       "usada": true
      },
      {
@@ -70,7 +70,7 @@
     "fechAnterior": 2982.0,
     "var": -2.11,
     "data": "01/12 14:29",
-    "emReais": 976.79
+    "emReais": 978.59
    }
   },
   {
@@ -79,14 +79,14 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1126.33,
-    "var": -0.76,
+    "valor": 1122.33,
+    "var": -0.36,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "valor": 1135.0,
+      "valor": 1123.0,
       "data": "01/12/2026",
       "usada": true
      },
@@ -108,8 +108,8 @@
     ],
     "ref": {
      "bolsa": 268.2,
-     "dolar": 5.5682,
-     "quando": "30/11"
+     "dolar": 5.5685,
+     "quando": "01/12"
     }
    },
    "bolsa": {
@@ -120,7 +120,7 @@
     "fechAnterior": 268.2,
     "var": -1.64,
     "data": "01/12 15:29",
-    "emReais": 1946.15
+    "emReais": 1949.74
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 25.08,
-    "var": -0.04,
+    "valor": 25.09,
+    "var": 0.04,
     "praca": "ES",
     "fontes": [
      {
@@ -151,7 +151,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.5,
+      "valor": 24.51,
       "data": "01/12/2026",
       "usada": true
      }
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.12
+    "emReais": 30.17
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,15 +180,15 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 17.53,
-    "var": -0.4,
+    "valor": 17.54,
+    "var": 0.06,
     "praca": "ES",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Linhares, R$ 281,49/arroba",
       "valor": 18.77,
-      "data": "30/11/2026",
+      "data": "01/12/2026",
       "usada": true
      },
      {
@@ -200,8 +200,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.024,85/saca",
-      "valor": 17.08,
+      "obs": "Espírito Santo, R$ 1.026,10/saca",
+      "valor": 17.1,
       "data": "01/12/2026",
       "usada": true
      },
@@ -227,7 +227,7 @@
      "dolar": 5.5685,
      "quando": "01/12"
     },
-    "saca": 1051.8
+    "saca": 1052.4
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
@@ -237,7 +237,7 @@
     "fechAnterior": 5193.0,
     "var": 0.94,
     "data": "01/12 15:29",
-    "emReais": 29.24
+    "emReais": 29.29
    }
   }
  ],
