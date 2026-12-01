@@ -4,7 +4,7 @@ Robô de coleta do site Cotações ES.
 
 Busca preços do produtor no Espírito Santo (café conilon tipo 7, arábica rio,
 pimenta-do-reino e cacau), bolsas (Londres e Nova York) e dólar, calcula a
-média das fontes e grava docs/data/precos.json e docs/data/historico.json.
+média das fontes e grava precos.json e historico.json.
 
 Regras:
 - Entra na média só fonte com data dos últimos 7 dias e do padrão certo.
@@ -25,8 +25,8 @@ import sys
 import traceback
 import urllib.request
 
-RAIZ = pathlib.Path(__file__).resolve().parent.parent
-DADOS = RAIZ / "docs" / "data"
+RAIZ = pathlib.Path(__file__).resolve().parent
+DADOS = RAIZ
 ARQ_PRECOS = DADOS / "precos.json"
 ARQ_HIST = DADOS / "historico.json"
 ARQ_MANUAL = RAIZ / "manual.json"
