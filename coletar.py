@@ -40,8 +40,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 # Contratos de bolsa acompanhados. Quando o mercado rolar para o próximo
 # vencimento, troque aqui (nome, símbolo e mês) e o robô refaz a base sozinho.
 BOLSAS = {
-    "conilon": {"nome": "Robusta Londres (mar/27)", "unidade": "US$/t", "casas": 0,
-                "yahoo": None, "na_mes": None, "cotacaodocafe": True},
+    "conilon": {"nome": "Robusta Londres (jan/27)", "unidade": "US$/t", "casas": 0,
+                "yahoo": None, "na_mes": None, "ice": "Jan27"},
     "arabica": {"nome": "Arábica Nova York (mar/27)", "unidade": "¢/lb", "casas": 2,
                 "yahoo": "KCH27.NYB", "na_mes": "Março/27"},
     "cacau": {"nome": "Cacau Nova York (mar/27)", "unidade": "US$/t", "casas": 0,
@@ -354,6 +354,25 @@ def bolsa_na(mes):
             "data": HOJE.strftime("%d/%m")}
 
 
+def bolsa_ice(contrato):
+    """Robusta Londres direto da bolsa ICE (dados com atraso de poucos minutos)."""
+    url = "https://www.ice.com/marketdata/api/productguide/charting/contract-data?productId=15247&hubId=17451&mode=2"
+    lista = json.loads(baixar(url))
+    for c in lista:
+        if c.get("marketStrip") == contrato and c.get("lastPrice"):
+            v = float(c["lastPrice"])
+            pct = float(c.get("change") or 0)
+            quando = (c.get("lastTime") or "")[:10]
+            hora = ""
+            try:
+                t = dt.datetime.strptime(c["lastTime"].replace(" GMT", ""), "%m/%d/%Y %I:%M %p").replace(tzinfo=dt.timezone.utc).astimezone(FUSO)
+                hora = t.strftime("%d/%m %H:%M")
+            except Exception:
+                hora = HOJE.strftime("%d/%m")
+            return {"valor": v, "fechAnterior": round(v / (1 + pct / 100), 2), "var": round(pct, 2), "data": hora}
+    return None
+
+
 def bolsa_cotacaodocafe():
     """Robusta Londres (fechamento) na página cotacaodocafe.com/cafe-na-bolsa/."""
     t = plano(baixar("https://cotacaodocafe.com/cafe-na-bolsa/"))
@@ -392,7 +411,7 @@ def tentar(nome, func, *args):
         return r
     except Exception as e:
         log(f"[erro] {nome}: {type(e).__name__}: {e}")
-        return [] if func not in (src_ipc, dolar, bolsa_yahoo, bolsa_na, bolsa_cotacaodocafe) else None
+        return [] if func not in (src_ipc, dolar, bolsa_yahoo, bolsa_na, bolsa_cotacaodocafe, bolsa_ice) else None
 
 
 def main():
@@ -472,6 +491,8 @@ def main():
             b = None
             if b_cfg["yahoo"]:
                 b = tentar(f"Bolsa {b_cfg['nome']} (Yahoo)", bolsa_yahoo, b_cfg["yahoo"])
+            if not b and b_cfg.get("ice"):
+                b = tentar(f"Bolsa {b_cfg['nome']} (ICE)", bolsa_ice, b_cfg["ice"])
             if not b and b_cfg.get("cotacaodocafe"):
                 b = tentar(f"Bolsa {b_cfg['nome']} (cotacaodocafe.com)", bolsa_cotacaodocafe)
             if not b and b_cfg["na_mes"]:
