@@ -142,7 +142,7 @@ function render(){
     return `<div class="row" style="--tint:${TINT[p.id]}">
       <div class="ico" aria-hidden="true">${ICON[p.id]||""}</div>
       <div><div class="name">${esc(NAME[p.id]||p.nome)}</div><div class="meta">${bol||"<span>sem bolsa</span>"}</div></div>
-      <div class="right"><div class="price"><small>R$</small>${brl(num(r.valor))}</div><div class="sub2">por ${unit}</div>${extra}</div>
+      <div class="right"><div class="price"><small>R$</small>${brl(num(r.valor),p.id==="arabica"?0:2)}</div><div class="sub2">por ${unit}</div>${extra}</div>
     </div>`}).join("");
 }
 
