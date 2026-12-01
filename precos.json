@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-01T20:58:54Z",
+ "atualizadoEm": "2026-12-01T22:42:51Z",
  "dolar": {
-  "valor": 5.5875,
-  "var": 0.34,
+  "valor": 5.5922,
+  "var": 0.43,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "01/12 17:58",
+  "data": "01/12 19:30",
   "fechAnterior": 5.5685
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2982.0,
     "var": -2.11,
     "data": "01/12 14:29",
-    "emReais": 978.59
+    "emReais": 979.42
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 268.2,
     "var": -1.64,
     "data": "01/12 15:29",
-    "emReais": 1949.74
+    "emReais": 1951.38
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.17
+    "emReais": 30.2
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -200,8 +200,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.026,10/saca",
-      "valor": 17.1,
+      "obs": "Espírito Santo, R$ 1.025,19/saca",
+      "valor": 17.09,
       "data": "01/12/2026",
       "usada": true
      },
@@ -237,7 +237,7 @@
     "fechAnterior": 5193.0,
     "var": 0.94,
     "data": "01/12 15:29",
-    "emReais": 29.29
+    "emReais": 29.31
    }
   }
  ],
