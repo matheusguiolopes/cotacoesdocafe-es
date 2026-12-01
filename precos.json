@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-01T13:08:17Z",
+ "atualizadoEm": "2026-12-01T13:15:10Z",
  "dolar": {
-  "valor": 5.5595,
-  "var": -0.16,
+  "valor": 5.5557,
+  "var": -0.23,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "01/12 10:08",
+  "data": "01/12 10:14",
   "fechAnterior": 5.5685
  },
  "produtos": [
@@ -57,20 +57,20 @@
      }
     ],
     "ref": {
-     "bolsa": 2922.97,
+     "bolsa": 2982.0,
      "dolar": 5.5685,
      "quando": "01/12"
     }
    },
    "bolsa": {
-    "nome": "Robusta Londres (mar/27)",
+    "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2937.0,
-    "fechAnterior": 2922.97,
-    "var": 0.48,
-    "data": "30/11",
-    "emReais": 979.7
+    "valor": 2947.0,
+    "fechAnterior": 2982.0,
+    "var": -1.17,
+    "data": "01/12 10:04",
+    "emReais": 982.36
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 267.3,
+    "valor": 267.15,
     "fechAnterior": 268.2,
-    "var": -0.34,
-    "data": "01/12 09:48",
-    "emReais": 1965.71
+    "var": -0.39,
+    "data": "01/12 09:54",
+    "emReais": 1963.26
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.02
+    "emReais": 30.0
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -236,8 +236,8 @@
     "valor": 5231.0,
     "fechAnterior": 5193.0,
     "var": 0.73,
-    "data": "01/12 09:48",
-    "emReais": 29.08
+    "data": "01/12 09:55",
+    "emReais": 29.06
    }
   }
  ],
@@ -252,7 +252,7 @@
   "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
   "[ok]   Campo Vivo: 3 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
-  "[ok]   Bolsa Robusta Londres (mar/27) (cotacaodocafe.com): 1 valor(es)",
+  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
