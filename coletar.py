@@ -40,8 +40,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 # Contratos de bolsa acompanhados. Quando o mercado rolar para o próximo
 # vencimento, troque aqui (nome, símbolo e mês) e o robô refaz a base sozinho.
 BOLSAS = {
-    "conilon": {"nome": "Robusta Londres (jan/27)", "unidade": "US$/t", "casas": 0,
-                "yahoo": None, "na_mes": "Janeiro/27"},
+    "conilon": {"nome": "Robusta Londres (mar/27)", "unidade": "US$/t", "casas": 0,
+                "yahoo": None, "na_mes": None, "cotacaodocafe": True},
     "arabica": {"nome": "Arábica Nova York (mar/27)", "unidade": "¢/lb", "casas": 2,
                 "yahoo": "KCH27.NYB", "na_mes": "Março/27"},
     "cacau": {"nome": "Cacau Nova York (mar/27)", "unidade": "US$/t", "casas": 0,
@@ -85,6 +85,17 @@ def texto(pagina):
     s = html.unescape(s).replace("\xa0", " ")
     linhas = [re.sub(r"[ \t]+", " ", l).strip() for l in s.split("\n")]
     return "\n".join(l for l in linhas if l)
+
+
+def plano(pagina):
+    """HTML -> texto corrido numa linha só (para páginas em cartões)."""
+    s = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", pagina)
+    s = re.sub(r"(?s)<!--.*?-->", "", s)
+    s = re.sub(r"<[^>]+>", " | ", s)
+    s = html.unescape(s).replace("\xa0", " ")
+    s = re.sub(r"\s+", " ", s)
+    s = re.sub(r"(\|\s*)+", "| ", s)
+    return s
 
 
 def num_br(s):
@@ -173,15 +184,11 @@ def src_agrolink_conilon():
 
 
 def src_agrolink_es():
-    t = texto(baixar("https://www.agrolink.com.br/cotacoes/es"))
-    out = []
-    for l in linhas_com(t, "Arábica Rio"):
-        if "Vitória" in l:
-            v, d = preco_e_data_da_linha(l, PRODUTOS["arabica"]["faixa"])
-            if v:
-                out.append(fonte("arabica", "Agrolink", "Vitória, bebida rio", v, d or HOJE))
-                break
-    return out
+    t = plano(baixar("https://www.agrolink.com.br/cotacoes/es"))
+    m = re.search(r"Caf[ée] Ar[áa]bica Rio Sc 60Kg[^R]{0,80}R\$\s*(\d{1,3}(?:\.\d{3})*,\d{2})\s*\|?\s*(\d{2}/\d{2})", t)
+    if not m:
+        return []
+    return [fonte("arabica", "Agrolink", "Vitória, bebida rio", num_br(m.group(1)), data_de(m.group(2)))]
 
 
 def src_agrolink_cacau():
@@ -267,13 +274,14 @@ def src_precodocacau():
 
 
 def src_erasmo():
-    t = texto(baixar("https://www.erasmoagro.com.br/cotacao"))
+    t = plano(baixar("https://www.erasmoagro.com.br/cotacao"))
     out = []
-    m = re.search(r"R\$\s*(\d{1,3},\d{2})\s*/kg", t)
-    md = re.search(r"Data na fonte:?\s*(\d{2}/\d{2}/\d{4})", t)
-    if m and md:
-        out.append(fonte("pimenta", "Painel do Produtor", "Média Vitória (via Erasmo Agro)", num_br(m.group(1)), data_de(md.group(1))))
-    m = re.search(r"Cacau.{0,300}?R\$\s*(\d{1,3},\d{2})\s*Quilo\s*·?\s*(\d{2}/\d{2}/\d{4})", t, re.S)
+    m = re.search(r"Erasmo Agro [ée] R\$\s*(\d{1,3},\d{2}) por kg, referente a (\d{2}/\d{2}/\d{4})", t)
+    if not m:
+        m = re.search(r"R\$\s*(\d{1,3},\d{2})\s*/?\s*kg.{0,200}?(\d{2}/\d{2}/\d{4})", t)
+    if m:
+        out.append(fonte("pimenta", "Painel do Produtor", "Média Vitória (via Erasmo Agro)", num_br(m.group(1)), data_de(m.group(2))))
+    m = re.search(r"Cacau.{0,300}?R\$\s*(\d{1,3},\d{2})\s*\|?\s*Quilo\s*·?\s*(\d{2}/\d{2}/\d{4})", t)
     if m:
         out.append(fonte("cacau", "Erasmo Agro", "Cacau, R$/kg", num_br(m.group(1)), data_de(m.group(2))))
     return out
@@ -281,11 +289,12 @@ def src_erasmo():
 
 def src_campovivo(anterior):
     """Campo Vivo não mostra data: se o valor mudou, data = hoje; senão mantém a data anterior."""
-    t = texto(baixar("https://campovivo.com.br/cotacoes/"))
+    t = plano(baixar("https://campovivo.com.br/cotacoes/"))
     out = []
     for prod, padrao, nome, obs in (
-        ("arabica", r"Ar[áa]bica bebida .rio.\s*\(CCCV\)\s*·?\s*R\$\s*(\d{1,3}(?:\.\d{3})*,\d{2})", "CCCV (via Campo Vivo)", "Arábica bebida rio, Vitória"),
-        ("pimenta", r"Pimenta-do-reino/kg\s*·?\s*R\$\s*(\d{1,3},\d{2})", "Campo Vivo", "Pimenta-do-reino ES"),
+        ("conilon", r"Conilon 7/8 \(CCCV\)[^R]{0,40}R\$\s*(\d{1,3}(?:\.\d{3})*,\d{2})", "CCCV", "Vitória, tipo 7/8 (via Campo Vivo)"),
+        ("arabica", r"Ar[áa]bica bebida .rio.\s*\(CCCV\)[^R]{0,10}R\$\s*(\d{1,3}(?:\.\d{3})*,\d{2})", "CCCV (via Campo Vivo)", "Arábica bebida rio, Vitória"),
+        ("pimenta", r"Pimenta-do-reino/kg[^R]{0,10}R\$\s*(\d{1,3},\d{2})", "Campo Vivo", "Pimenta-do-reino ES"),
     ):
         m = re.search(padrao, t)
         if not m:
@@ -298,14 +307,22 @@ def src_campovivo(anterior):
 
 
 def src_ipc():
-    t = texto(baixar("https://www.ipcnet.org/"))
-    m = re.search(r"Brazil[^\n]{0,80}?ASTA[^\n]{0,40}?(\d{1,2},\d{3}(?:\.\d+)?)", t)
+    t = plano(baixar("https://www.ipcnet.org/"))
+    m = re.search(r"Brazil Black\s*-?\s*Pepper ASTA 570\s*\|\s*(\d{1,2},\d{3})\s*\|\s*([+\-]?\d+(?:\.\d+)?)%", t)
     if not m:
         return None
-    return {"valor": num_en(m.group(1)), "data": HOJE.strftime("%d/%m")}
+    md = re.search(r"DAILY PRICES\s*\|?\s*(\d{2})-(\d{2})-(\d{4})", t)
+    return {"valor": num_en(m.group(1)), "var": float(m.group(2)),
+            "data": f"{md.group(1)}/{md.group(2)}" if md else HOJE.strftime("%d/%m")}
 
 
 def dolar():
+    try:
+        b = bolsa_yahoo("BRL=X")
+        return {"valor": round(b["valor"], 4), "var": b["var"], "fonte": "Yahoo Finance (USD/BRL)",
+                "data": b["data"], "fechAnterior": round(b["fechAnterior"], 4)}
+    except Exception as e:
+        log(f"[aviso] dólar Yahoo falhou ({e}); tentando AwesomeAPI")
     j = json.loads(baixar("https://economia.awesomeapi.com.br/json/last/USD-BRL"))["USDBRL"]
     v = float(j["bid"])
     pct = float(j.get("pctChange") or 0)
@@ -315,7 +332,7 @@ def dolar():
 
 
 def bolsa_yahoo(simbolo):
-    j = json.loads(baixar(f"https://query1.finance.yahoo.com/v8/finance/chart/{simbolo}?interval=1d&range=5d"))
+    j = json.loads(baixar(f"https://query1.finance.yahoo.com/v8/finance/chart/{simbolo}?interval=1d&range=1d"))
     meta = j["chart"]["result"][0]["meta"]
     v = float(meta["regularMarketPrice"])
     prev = float(meta.get("chartPreviousClose") or meta.get("previousClose") or v)
@@ -335,6 +352,20 @@ def bolsa_na(mes):
     prev = v - pontos
     return {"valor": v, "fechAnterior": prev, "var": round((v / prev - 1) * 100, 2) if prev else 0,
             "data": HOJE.strftime("%d/%m")}
+
+
+def bolsa_cotacaodocafe():
+    """Robusta Londres (fechamento) na página cotacaodocafe.com/cafe-na-bolsa/."""
+    t = plano(baixar("https://cotacaodocafe.com/cafe-na-bolsa/"))
+    m = re.search(r"Robusta Londres\s*\|?\s*US\$\s*(\d{1,2}\.\d{3})/t\s*\|?\s*([▲▼])\s*([+−\-]?\d+(?:,\d+)?)%", t)
+    if not m:
+        return None
+    v = num_br(m.group(1).replace(".", ""))
+    pct = num_br(m.group(3).replace("−", "-").replace("+", ""))
+    pct = -abs(pct) if m.group(2) == "▼" else abs(pct)
+    md = re.search(r"Fechamento de (\d{2}/\d{2})/\d{4}", t)
+    return {"valor": v, "fechAnterior": round(v / (1 + pct / 100), 2), "var": round(pct, 2),
+            "data": md.group(1) if md else HOJE.strftime("%d/%m")}
 
 
 def em_reais(prod, valor, d):
@@ -361,7 +392,7 @@ def tentar(nome, func, *args):
         return r
     except Exception as e:
         log(f"[erro] {nome}: {type(e).__name__}: {e}")
-        return [] if func not in (src_ipc, dolar, bolsa_yahoo, bolsa_na) else None
+        return [] if func not in (src_ipc, dolar, bolsa_yahoo, bolsa_na, bolsa_cotacaodocafe) else None
 
 
 def main():
@@ -428,15 +459,6 @@ def main():
             g["usada"] = bool(ok)
             g["data"] = fmt_data(dd) if dd else f.get("data")
             lista.append(g)
-        # mesmo número da mesma data de duas fontes do cacau (ex.: Agrolink repassado) conta uma vez
-        vistos = set()
-        for g in sorted(lista, key=lambda x: (not x["usada"], x.get("manual", False))):
-            chave = (round(g["valor"], 2), g["data"])
-            if g["usada"] and chave in vistos:
-                g["usada"] = False
-                g["obs"] = (g.get("obs") or "") + " (mesmo valor de outra fonte, não contado duas vezes)"
-            if g["usada"]:
-                vistos.add(chave)
         lista.sort(key=lambda g: (not g["usada"], g["nome"]))
         usadas = [g["valor"] for g in lista if g["usada"]]
         media = round(sum(usadas) / len(usadas), 2) if usadas else vreg.get("valor")
@@ -450,6 +472,8 @@ def main():
             b = None
             if b_cfg["yahoo"]:
                 b = tentar(f"Bolsa {b_cfg['nome']} (Yahoo)", bolsa_yahoo, b_cfg["yahoo"])
+            if not b and b_cfg.get("cotacaodocafe"):
+                b = tentar(f"Bolsa {b_cfg['nome']} (cotacaodocafe.com)", bolsa_cotacaodocafe)
             if not b and b_cfg["na_mes"]:
                 b = tentar(f"Bolsa {b_cfg['nome']} (Notícias Agrícolas)", bolsa_na, b_cfg["na_mes"])
             if b:
@@ -458,9 +482,8 @@ def main():
                 bolsa = dict(vb) if vb.get("nome") == b_cfg["nome"] else None
         else:  # pimenta: referência de exportação IPC
             b = tentar("IPC pimenta", src_ipc)
-            if b and vb.get("valor"):
-                b["var"] = round((b["valor"] / vb["valor"] - 1) * 100, 2) if abs(b["valor"] - vb["valor"]) > 0.01 else vb.get("var", 0)
-                b["fechAnterior"] = vb["valor"] if abs(b["valor"] - vb["valor"]) > 0.01 else vb.get("fechAnterior", b["valor"])
+            if b:
+                b["fechAnterior"] = b["valor"]  # IPC é diário; a base do estimado é o próprio valor publicado
             bolsa = ({"nome": "Exportação Brasil ASTA (IPC)", "unidade": "US$/t", "casas": 0, **b} if b
                      else (dict(vb) if vb else None))
         if bolsa and dv:
