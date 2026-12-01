@@ -138,7 +138,7 @@ function render(){
     const nf=Array.isArray(r.fontes)?r.fontes.filter(f=>f&&f.usada).length:0;
     const unit=p.unidade==="sc"?"saca":"kg";
     const bol=b&&num(b.var)!==null?`<span>${esc(BN[p.id]||"Bolsa")}</span>${pill(b.var)}`:"";
-    const extra=(num(r.saca)!==null?`<div class="sub2">R$ ${brl(r.saca)} a saca</div>`:`<div class="sub2">${nf} fonte${nf===1?"":"s"}</div>`);
+    const extra=(num(r.saca)!==null?`<div class="sub2">R$ ${brl(r.saca)} a saca</div>`:"");
     return `<div class="row" style="--tint:${TINT[p.id]}">
       <div class="ico" aria-hidden="true">${ICON[p.id]||""}</div>
       <div><div class="name">${esc(NAME[p.id]||p.nome)}</div><div class="meta">${bol||"<span>sem bolsa</span>"}</div></div>
