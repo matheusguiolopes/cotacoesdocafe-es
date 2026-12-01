@@ -148,7 +148,7 @@ function render(){
 
 async function carregar(){
   try{
-    const r=await fetch("data/precos.json?t="+Date.now(),{cache:"no-store"});
+    const r=await fetch("precos.json?t="+Date.now(),{cache:"no-store"});
     if(!r.ok)throw new Error(r.status);
     state=await r.json();$("status").textContent="";render();
   }catch(e){if(!state)$("status").textContent="Não foi possível carregar as cotações. Verifique a conexão.";}
