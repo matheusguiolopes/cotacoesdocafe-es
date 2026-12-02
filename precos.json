@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-02T14:51:15Z",
+ "atualizadoEm": "2026-12-02T16:57:30Z",
  "dolar": {
-  "valor": 5.5954,
-  "var": 0.06,
+  "valor": 5.5841,
+  "var": -0.14,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "02/12 11:50",
+  "data": "02/12 13:57",
   "fechAnterior": 5.5922
  },
  "produtos": [
@@ -14,15 +14,15 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 841.25,
-    "var": -0.09,
+    "valor": 838.75,
+    "var": -0.3,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "26 praças do ES, tipo 7",
-      "valor": 835.0,
-      "data": "01/12/2026",
+      "obs": "15 praças do ES, tipo 7",
+      "valor": 825.0,
+      "data": "02/12/2026",
       "usada": true
      },
      {
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2956.0,
+    "valor": 2950.0,
     "fechAnterior": 2927.0,
-    "var": 0.99,
-    "data": "02/12 11:41",
-    "emReais": 992.4
+    "var": 0.79,
+    "data": "02/12 13:46",
+    "emReais": 988.39
    }
   },
   {
@@ -79,14 +79,14 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1111.33,
-    "var": -0.98,
+    "valor": 1100.33,
+    "var": -0.99,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "valor": 1123.0,
+      "valor": 1090.0,
       "data": "02/12/2026",
       "usada": true
      },
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 266.5,
+    "valor": 264.25,
     "fechAnterior": 263.45,
-    "var": 1.16,
-    "data": "02/12 11:30",
-    "emReais": 1972.48
+    "var": 0.3,
+    "data": "02/12 13:37",
+    "emReais": 1951.88
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 25.36,
-    "var": 0.24,
+    "valor": 25.34,
+    "var": -0.08,
     "praca": "ES",
     "fontes": [
      {
@@ -151,7 +151,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.59,
+      "valor": 24.51,
       "data": "02/12/2026",
       "usada": true
      }
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.22
+    "emReais": 30.15
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 17.89,
-    "var": -0.22,
+    "valor": 18.03,
+    "var": 0.78,
     "praca": "ES",
     "fontes": [
      {
@@ -200,24 +200,24 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.088,87/saca",
-      "valor": 18.15,
+      "obs": "Espírito Santo, R$ 1.114,35/saca",
+      "valor": 18.57,
       "data": "02/12/2026",
       "usada": true
      },
      {
       "nome": "Agrolink",
-      "obs": "Itamaraju, R$ 265,00/arroba (Bahia, fora do ES, só referência)",
-      "valor": 17.67,
-      "data": "30/11/2026",
+      "obs": "Itamaraju, R$ 237,50/arroba (Bahia, fora do ES, só referência)",
+      "valor": 15.83,
+      "data": "02/12/2026",
       "ref": true,
       "usada": false
      },
      {
       "nome": "Agrolink",
-      "obs": "Eunápolis, R$ 270,00/arroba (Bahia, fora do ES, só referência)",
-      "valor": 18.0,
-      "data": "01/12/2026",
+      "obs": "Eunápolis, R$ 240,00/arroba (Bahia, fora do ES, só referência)",
+      "valor": 16.0,
+      "data": "02/12/2026",
       "ref": true,
       "usada": false
      }
@@ -227,17 +227,17 @@
      "dolar": 5.5922,
      "quando": "02/12"
     },
-    "saca": 1073.4
+    "saca": 1081.8
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5456.0,
+    "valor": 5437.0,
     "fechAnterior": 5216.0,
-    "var": 4.6,
-    "data": "02/12 11:30",
-    "emReais": 30.53
+    "var": 4.24,
+    "data": "02/12 13:37",
+    "emReais": 30.36
    }
   }
  ],
