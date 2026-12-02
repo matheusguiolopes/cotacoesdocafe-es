@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-02T20:57:36Z",
+ "atualizadoEm": "2026-12-02T22:48:54Z",
  "dolar": {
   "valor": 5.5895,
   "var": -0.05,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "02/12 17:57",
+  "data": "02/12 19:30",
   "fechAnterior": 5.5922
  },
  "produtos": [
@@ -200,8 +200,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.099,67/saca",
-      "valor": 18.33,
+      "obs": "Espírito Santo, R$ 1.098,93/saca",
+      "valor": 18.32,
       "data": "02/12/2026",
       "usada": true
      },
