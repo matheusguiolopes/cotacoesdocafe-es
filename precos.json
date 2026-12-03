@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-03T18:55:46Z",
+ "atualizadoEm": "2026-12-03T20:59:32Z",
  "dolar": {
-  "valor": 5.6522,
-  "var": 1.12,
+  "valor": 5.6698,
+  "var": 1.44,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "03/12 15:55",
+  "data": "03/12 17:59",
   "fechAnterior": 5.5895
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2952.0,
     "var": -1.12,
     "data": "03/12 14:29",
-    "emReais": 989.93
+    "emReais": 993.01
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 266.6,
     "var": 1.5,
     "data": "03/12 15:29",
-    "emReais": 2023.16
+    "emReais": 2029.46
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.52
+    "emReais": 30.62
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -200,24 +200,24 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.079,11/saca",
-      "valor": 17.99,
+      "obs": "Espírito Santo, R$ 1.079,87/saca",
+      "valor": 18.0,
       "data": "03/12/2026",
       "usada": true
      },
      {
       "nome": "Agrolink",
-      "obs": "Itamaraju, R$ 237,50/arroba (Bahia, fora do ES, só referência)",
-      "valor": 15.83,
-      "data": "02/12/2026",
+      "obs": "Itamaraju, R$ 240,00/arroba (Bahia, fora do ES, só referência)",
+      "valor": 16.0,
+      "data": "03/12/2026",
       "ref": true,
       "usada": false
      },
      {
       "nome": "Agrolink",
-      "obs": "Eunápolis, R$ 240,00/arroba (Bahia, fora do ES, só referência)",
-      "valor": 16.0,
-      "data": "02/12/2026",
+      "obs": "Eunápolis, R$ 250,00/arroba (Bahia, fora do ES, só referência)",
+      "valor": 16.67,
+      "data": "03/12/2026",
       "ref": true,
       "usada": false
      }
@@ -237,7 +237,7 @@
     "fechAnterior": 5443.0,
     "var": -1.73,
     "data": "03/12 15:29",
-    "emReais": 30.23
+    "emReais": 30.33
    }
   }
  ],
