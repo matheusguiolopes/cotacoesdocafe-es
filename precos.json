@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-04T16:58:48Z",
+ "atualizadoEm": "2026-12-04T17:59:13Z",
  "dolar": {
-  "valor": 5.6744,
-  "var": 0.49,
+  "valor": 5.6816,
+  "var": 0.61,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "04/12 13:58",
+  "data": "04/12 14:59",
   "fechAnterior": 5.647
  },
  "produtos": [
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2918.0,
+    "valor": 2897.0,
     "fechAnterior": 2920.0,
-    "var": -0.07,
-    "data": "04/12 13:47",
-    "emReais": 993.47
+    "var": -0.79,
+    "data": "04/12 14:29",
+    "emReais": 987.58
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 269.45,
+    "valor": 268.0,
     "fechAnterior": 271.8,
-    "var": -0.86,
-    "data": "04/12 13:38",
-    "emReais": 2022.47
+    "var": -1.4,
+    "data": "04/12 14:38",
+    "emReais": 2014.14
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.64
+    "emReais": 30.68
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5475.0,
+    "valor": 5462.0,
     "fechAnterior": 5365.0,
-    "var": 2.05,
-    "data": "04/12 13:38",
-    "emReais": 31.07
+    "var": 1.81,
+    "data": "04/12 14:38",
+    "emReais": 31.03
    }
   }
  ],
