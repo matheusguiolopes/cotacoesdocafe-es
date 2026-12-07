@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-07T14:25:59Z",
+ "atualizadoEm": "2026-12-07T15:40:44Z",
  "dolar": {
-  "valor": 5.6369,
-  "var": -1.17,
+  "valor": 5.6483,
+  "var": -0.97,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "07/12 11:25",
+  "data": "07/12 12:40",
   "fechAnterior": 5.7034
  },
  "produtos": [
@@ -14,15 +14,15 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 838.0,
-    "var": 0.18,
+    "valor": 835.5,
+    "var": -0.3,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "26 praças do ES, tipo 7",
-      "valor": 820.0,
-      "data": "04/12/2026",
+      "obs": "15 praças do ES, tipo 7",
+      "valor": 810.0,
+      "data": "07/12/2026",
       "usada": true
      },
      {
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2806.0,
+    "valor": 2771.0,
     "fechAnterior": 2903.0,
-    "var": -3.34,
-    "data": "07/12 11:14",
-    "emReais": 949.03
+    "var": -4.55,
+    "data": "07/12 12:30",
+    "emReais": 939.09
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 265.2,
+    "valor": 264.85,
     "fechAnterior": 267.95,
-    "var": -1.03,
-    "data": "07/12 11:05",
-    "emReais": 1977.42
+    "var": -1.16,
+    "data": "07/12 12:20",
+    "emReais": 1978.8
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.96,
-    "var": 0.85,
+    "valor": 24.95,
+    "var": -0.04,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.92,
+      "valor": 24.91,
       "data": "07/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.44
+    "emReais": 30.5
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5493.0,
+    "valor": 5510.0,
     "fechAnterior": 5470.0,
-    "var": 0.42,
-    "data": "07/12 11:05",
-    "emReais": 30.96
+    "var": 0.73,
+    "data": "07/12 12:20",
+    "emReais": 31.12
    }
   }
  ],
