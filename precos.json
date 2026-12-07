@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-07T20:57:29Z",
+ "atualizadoEm": "2026-12-07T21:53:04Z",
  "dolar": {
-  "valor": 5.6833,
-  "var": -0.35,
+  "valor": 5.6869,
+  "var": -0.29,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "07/12 17:57",
+  "data": "07/12 18:45",
   "fechAnterior": 5.7034
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2903.0,
     "var": -4.24,
     "data": "07/12 14:29",
-    "emReais": 947.97
+    "emReais": 948.57
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 267.95,
     "var": -0.06,
     "data": "07/12 15:29",
-    "emReais": 2013.24
+    "emReais": 2014.51
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.69
+    "emReais": 30.71
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 17.16,
-    "var": 1.24,
+    "valor": 17.18,
+    "var": 0.12,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 932,88/saca",
-      "valor": 15.55,
+      "obs": "Espírito Santo, R$ 935,58/saca",
+      "valor": 15.59,
       "data": "07/12/2026",
       "usada": true
      },
@@ -227,7 +227,7 @@
      "dolar": 5.7034,
      "quando": "07/12"
     },
-    "saca": 1029.6
+    "saca": 1030.8
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
@@ -237,7 +237,7 @@
     "fechAnterior": 5470.0,
     "var": 1.77,
     "data": "07/12 15:29",
-    "emReais": 31.64
+    "emReais": 31.66
    }
   }
  ],
@@ -248,9 +248,9 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[ok]   Preço do Cacau: 1 valor(es)",
+  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
+  "[ok]   Campo Vivo: 3 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
