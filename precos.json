@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-08T20:49:50Z",
+ "atualizadoEm": "2026-12-08T21:50:35Z",
  "dolar": {
-  "valor": 5.7143,
-  "var": 0.48,
+  "valor": 5.7092,
+  "var": 0.39,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "08/12 17:49",
+  "data": "08/12 18:50",
   "fechAnterior": 5.6872
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2785.0,
     "var": -2.23,
     "data": "08/12 14:29",
-    "emReais": 933.6
+    "emReais": 932.77
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 269.4,
     "var": 0.2,
     "data": "08/12 15:29",
-    "emReais": 2040.47
+    "emReais": 2038.65
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.86
+    "emReais": 30.83
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -237,7 +237,7 @@
     "fechAnterior": 5534.0,
     "var": -2.15,
     "data": "08/12 15:29",
-    "emReais": 30.94
+    "emReais": 30.92
    }
   }
  ],
