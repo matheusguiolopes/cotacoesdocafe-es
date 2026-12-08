@@ -1,11 +1,11 @@
 {
- "atualizadoEm": "2026-12-07T21:53:04Z",
+ "atualizadoEm": "2026-12-08T10:54:05Z",
  "dolar": {
-  "valor": 5.6869,
-  "var": -0.29,
+  "valor": 5.6884,
+  "var": 0.02,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "07/12 18:45",
-  "fechAnterior": 5.7034
+  "data": "08/12 07:18",
+  "fechAnterior": 5.6872
  },
  "produtos": [
   {
@@ -14,13 +14,13 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 835.5,
-    "var": -0.3,
+    "valor": 835.67,
+    "var": 0.02,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "15 praças do ES, tipo 7",
+      "obs": "26 praças do ES, tipo 7",
       "valor": 810.0,
       "data": "07/12/2026",
       "usada": true
@@ -31,13 +31,6 @@
       "valor": 824.0,
       "data": "07/12/2026",
       "usada": true
-     },
-     {
-      "data": "30/11/2026",
-      "nome": "Cooabriel",
-      "obs": "São Gabriel da Palha, tipo 7 (mesmo valor de outra fonte, não contado duas vezes)",
-      "usada": true,
-      "valor": 835
      },
      {
       "nome": "Painel do Café",
@@ -54,23 +47,30 @@
       "usada": false,
       "valor": 875.94,
       "ref": true
+     },
+     {
+      "data": "30/11/2026",
+      "nome": "Cooabriel",
+      "obs": "São Gabriel da Palha, tipo 7 (mesmo valor de outra fonte, não contado duas vezes)",
+      "usada": false,
+      "valor": 835
      }
     ],
     "ref": {
-     "bolsa": 2903.0,
-     "dolar": 5.7034,
-     "quando": "07/12"
+     "bolsa": 2785.0,
+     "dolar": 5.6872,
+     "quando": "08/12"
     }
    },
    "bolsa": {
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2780.0,
-    "fechAnterior": 2903.0,
-    "var": -4.24,
-    "data": "07/12 14:29",
-    "emReais": 948.57
+    "valor": 2753.0,
+    "fechAnterior": 2785.0,
+    "var": -1.15,
+    "data": "08/12 07:43",
+    "emReais": 939.61
    }
   },
   {
@@ -87,7 +87,7 @@
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
       "valor": 1100.0,
-      "data": "07/12/2026",
+      "data": "08/12/2026",
       "usada": true
      },
      {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 267.8,
-    "fechAnterior": 267.95,
-    "var": -0.06,
-    "data": "07/12 15:29",
-    "emReais": 2014.51
+    "valor": 266.55,
+    "fechAnterior": 269.4,
+    "var": -1.06,
+    "data": "08/12 07:33",
+    "emReais": 2005.64
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.91,
-    "var": -0.08,
+    "valor": 25.05,
+    "var": 0.56,
     "praca": "ES",
     "fontes": [
      {
@@ -143,8 +143,8 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.82,
-      "data": "07/12/2026",
+      "valor": 25.1,
+      "data": "08/12/2026",
       "usada": true
      },
      {
@@ -158,8 +158,8 @@
     ],
     "ref": {
      "bolsa": 5400.0,
-     "dolar": 5.7034,
-     "quando": "07/12"
+     "dolar": 5.6872,
+     "quando": "08/12"
     }
    },
    "bolsa": {
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.71
+    "emReais": 30.72
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 17.18,
-    "var": 0.12,
+    "valor": 17.17,
+    "var": -0.06,
     "praca": "ES",
     "fontes": [
      {
@@ -193,9 +193,9 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 935,58/saca",
-      "valor": 15.59,
-      "data": "07/12/2026",
+      "obs": "Espírito Santo, R$ 934,35/saca",
+      "valor": 15.57,
+      "data": "08/12/2026",
       "usada": true
      },
      {
@@ -223,21 +223,21 @@
      }
     ],
     "ref": {
-     "bolsa": 5470.0,
-     "dolar": 5.7034,
-     "quando": "07/12"
+     "bolsa": 5534.0,
+     "dolar": 5.6872,
+     "quando": "08/12"
     },
-    "saca": 1030.8
+    "saca": 1030.2
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5567.0,
-    "fechAnterior": 5470.0,
-    "var": 1.77,
-    "data": "07/12 15:29",
-    "emReais": 31.66
+    "valor": 5562.0,
+    "fechAnterior": 5534.0,
+    "var": 0.51,
+    "data": "08/12 07:33",
+    "emReais": 31.64
    }
   }
  ],
