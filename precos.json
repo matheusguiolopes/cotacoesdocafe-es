@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-09T18:38:48Z",
+ "atualizadoEm": "2026-12-09T20:11:11Z",
  "dolar": {
-  "valor": 5.6925,
-  "var": -0.32,
+  "valor": 5.6859,
+  "var": -0.43,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "09/12 15:38",
+  "data": "09/12 17:11",
   "fechAnterior": 5.7107
  },
  "produtos": [
@@ -20,9 +20,9 @@
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "26 praças do ES, tipo 7",
+      "obs": "15 praças do ES, tipo 7",
       "valor": 800.0,
-      "data": "08/12/2026",
+      "data": "09/12/2026",
       "usada": true
      },
      {
@@ -70,7 +70,7 @@
     "fechAnterior": 2717.0,
     "var": 2.25,
     "data": "09/12 14:29",
-    "emReais": 948.83
+    "emReais": 947.73
    }
   },
   {
@@ -79,14 +79,14 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1081.0,
+    "valor": 1087.0,
     "var": 0.56,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "valor": 1075.0,
+      "valor": 1087.0,
       "data": "09/12/2026",
       "usada": true
      },
@@ -119,8 +119,8 @@
     "valor": 275.95,
     "fechAnterior": 269.95,
     "var": 2.22,
-    "data": "09/12 15:17",
-    "emReais": 2077.87
+    "data": "09/12 15:29",
+    "emReais": 2075.46
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.95,
-    "var": -0.24,
+    "valor": 24.94,
+    "var": -0.04,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.9,
+      "valor": 24.88,
       "data": "09/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.74
+    "emReais": 30.7
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 16.75,
-    "var": 0.66,
+    "valor": 16.7,
+    "var": -0.3,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 883,99/saca",
-      "valor": 14.73,
+      "obs": "Espírito Santo, R$ 878,21/saca",
+      "valor": 14.64,
       "data": "09/12/2026",
       "usada": true
      },
@@ -227,17 +227,17 @@
      "dolar": 5.7107,
      "quando": "09/12"
     },
-    "saca": 1005.0
+    "saca": 1002.0
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5411.0,
+    "valor": 5403.0,
     "fechAnterior": 5441.0,
-    "var": -0.55,
-    "data": "09/12 15:18",
-    "emReais": 30.8
+    "var": -0.7,
+    "data": "09/12 15:29",
+    "emReais": 30.72
    }
   }
  ],
