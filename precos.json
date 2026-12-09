@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-09T11:37:04Z",
+ "atualizadoEm": "2026-12-09T13:23:47Z",
  "dolar": {
-  "valor": 5.7067,
-  "var": -0.07,
+  "valor": 5.692,
+  "var": -0.33,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "09/12 08:36",
+  "data": "09/12 10:23",
   "fechAnterior": 5.7107
  },
  "produtos": [
@@ -14,8 +14,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 803.0,
-    "var": -3.52,
+    "valor": 800.0,
+    "var": -0.37,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
@@ -28,7 +28,7 @@
      {
       "nome": "CCCV",
       "obs": "Vitória, tipo 7/8 (via Campo Vivo)",
-      "valor": 806.0,
+      "valor": 800.0,
       "data": "09/12/2026",
       "usada": true
      },
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2792.0,
+    "valor": 2777.0,
     "fechAnterior": 2717.0,
-    "var": 2.76,
-    "data": "09/12 08:26",
-    "emReais": 955.99
+    "var": 2.21,
+    "data": "09/12 10:13",
+    "emReais": 948.4
    }
   },
   {
@@ -79,8 +79,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1075.0,
-    "var": -2.15,
+    "valor": 1081.0,
+    "var": 0.56,
     "praca": "Vitória",
     "fontes": [
      {
@@ -93,7 +93,7 @@
      {
       "nome": "CCCV (via Campo Vivo)",
       "obs": "Arábica bebida rio, Vitória",
-      "valor": 1075.0,
+      "valor": 1087.0,
       "data": "09/12/2026",
       "usada": true
      },
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 274.7,
+    "valor": 271.85,
     "fechAnterior": 269.95,
-    "var": 1.76,
-    "data": "09/12 08:16",
-    "emReais": 2073.61
+    "var": 0.7,
+    "data": "09/12 10:03",
+    "emReais": 2046.81
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 25.07,
-    "var": 0.24,
+    "valor": 25.02,
+    "var": -0.2,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 25.15,
+      "valor": 25.05,
       "data": "09/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.82
+    "emReais": 30.74
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,7 +180,7 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 16.78,
+    "valor": 16.77,
     "var": -0.06,
     "praca": "ES",
     "fontes": [
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 887,52/saca",
-      "valor": 14.79,
+      "obs": "Espírito Santo, R$ 886,37/saca",
+      "valor": 14.77,
       "data": "09/12/2026",
       "usada": true
      },
@@ -227,17 +227,17 @@
      "dolar": 5.7107,
      "quando": "09/12"
     },
-    "saca": 1006.8
+    "saca": 1006.2
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5419.0,
+    "valor": 5427.0,
     "fechAnterior": 5441.0,
-    "var": -0.4,
-    "data": "09/12 08:17",
-    "emReais": 30.92
+    "var": -0.26,
+    "data": "09/12 10:03",
+    "emReais": 30.89
    }
   }
  ],
