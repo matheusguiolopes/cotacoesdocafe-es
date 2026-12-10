@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-10T15:37:32Z",
+ "atualizadoEm": "2026-12-10T17:25:04Z",
  "dolar": {
-  "valor": 5.7484,
-  "var": 1.25,
+  "valor": 5.7394,
+  "var": 1.09,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "10/12 12:37",
+  "data": "10/12 14:24",
   "fechAnterior": 5.6774
  },
  "produtos": [
@@ -14,15 +14,15 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 800.0,
-    "var": -0.37,
+    "valor": 795.0,
+    "var": -0.62,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "26 praças do ES, tipo 7",
-      "valor": 800.0,
-      "data": "09/12/2026",
+      "obs": "15 praças do ES, tipo 7",
+      "valor": 790.0,
+      "data": "10/12/2026",
       "usada": true
      },
      {
@@ -57,20 +57,20 @@
      }
     ],
     "ref": {
-     "bolsa": 2717.0,
-     "dolar": 5.7107,
-     "quando": "09/12"
+     "bolsa": 2780.0,
+     "dolar": 5.6774,
+     "quando": "10/12"
     }
    },
    "bolsa": {
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2738.0,
+    "valor": 2746.0,
     "fechAnterior": 2780.0,
-    "var": -1.51,
-    "data": "10/12 12:27",
-    "emReais": 944.35
+    "var": -1.22,
+    "data": "10/12 14:14",
+    "emReais": 945.62
    }
   },
   {
@@ -79,14 +79,14 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1087.0,
-    "var": 0.56,
+    "valor": 1085.0,
+    "var": -0.18,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "valor": 1087.0,
+      "valor": 1083.0,
       "data": "10/12/2026",
       "usada": true
      },
@@ -107,20 +107,20 @@
      }
     ],
     "ref": {
-     "bolsa": 269.95,
-     "dolar": 5.7107,
-     "quando": "09/12"
+     "bolsa": 275.0,
+     "dolar": 5.6774,
+     "quando": "10/12"
     }
    },
    "bolsa": {
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 275.4,
+    "valor": 275.2,
     "fechAnterior": 275.0,
-    "var": 0.15,
-    "data": "10/12 12:17",
-    "emReais": 2094.09
+    "var": 0.07,
+    "data": "10/12 14:04",
+    "emReais": 2089.29
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 25.11,
-    "var": 0.68,
+    "valor": 25.09,
+    "var": -0.08,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 25.22,
+      "valor": 25.18,
       "data": "10/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 31.04
+    "emReais": 30.99
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,21 +180,21 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 16.37,
-    "var": -0.73,
+    "valor": 16.29,
+    "var": -0.49,
     "praca": "ES",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Linhares, R$ 281,49/arroba",
       "valor": 18.77,
-      "data": "04/12/2026",
+      "data": "10/12/2026",
       "usada": true
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 838,05/saca",
-      "valor": 13.97,
+      "obs": "Espírito Santo, R$ 828,15/saca",
+      "valor": 13.8,
       "data": "10/12/2026",
       "usada": true
      },
@@ -227,17 +227,17 @@
      "dolar": 5.6774,
      "quando": "10/12"
     },
-    "saca": 982.2
+    "saca": 977.4
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5248.0,
+    "valor": 5224.0,
     "fechAnterior": 5401.0,
-    "var": -2.83,
-    "data": "10/12 12:17",
-    "emReais": 30.17
+    "var": -3.28,
+    "data": "10/12 14:04",
+    "emReais": 29.98
    }
   }
  ],
