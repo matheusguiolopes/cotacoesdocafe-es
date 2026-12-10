@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-10T13:34:56Z",
+ "atualizadoEm": "2026-12-10T15:37:32Z",
  "dolar": {
-  "valor": 5.7258,
-  "var": 0.85,
+  "valor": 5.7484,
+  "var": 1.25,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "10/12 10:34",
+  "data": "10/12 12:37",
   "fechAnterior": 5.6774
  },
  "produtos": [
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2729.0,
+    "valor": 2738.0,
     "fechAnterior": 2780.0,
-    "var": -1.83,
-    "data": "10/12 10:22",
-    "emReais": 937.54
+    "var": -1.51,
+    "data": "10/12 12:27",
+    "emReais": 944.35
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 275.95,
+    "valor": 275.4,
     "fechAnterior": 275.0,
-    "var": 0.35,
-    "data": "10/12 10:14",
-    "emReais": 2090.02
+    "var": 0.15,
+    "data": "10/12 12:17",
+    "emReais": 2094.09
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.94,
-    "var": -0.04,
+    "valor": 25.11,
+    "var": 0.68,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.88,
+      "valor": 25.22,
       "data": "10/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": -2.78,
     "data": "20/11",
     "fechAnterior": 5400.0,
-    "emReais": 30.92
+    "emReais": 31.04
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 16.49,
-    "var": -1.38,
+    "valor": 16.37,
+    "var": -0.73,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 852,59/saca",
-      "valor": 14.21,
+      "obs": "Espírito Santo, R$ 838,05/saca",
+      "valor": 13.97,
       "data": "10/12/2026",
       "usada": true
      },
@@ -227,17 +227,17 @@
      "dolar": 5.6774,
      "quando": "10/12"
     },
-    "saca": 989.4
+    "saca": 982.2
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5266.0,
+    "valor": 5248.0,
     "fechAnterior": 5401.0,
-    "var": -2.5,
-    "data": "10/12 10:14",
-    "emReais": 30.15
+    "var": -2.83,
+    "data": "10/12 12:17",
+    "emReais": 30.17
    }
   }
  ],
