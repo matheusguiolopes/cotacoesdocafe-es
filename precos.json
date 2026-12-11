@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-11T12:57:40Z",
+ "atualizadoEm": "2026-12-11T14:49:15Z",
  "dolar": {
-  "valor": 5.731,
-  "var": -0.81,
+  "valor": 5.7493,
+  "var": -0.49,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "11/12 09:57",
+  "data": "11/12 11:49",
   "fechAnterior": 5.7779
  },
  "produtos": [
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2716.0,
+    "valor": 2671.0,
     "fechAnterior": 2752.0,
-    "var": -1.31,
-    "data": "11/12 09:47",
-    "emReais": 933.92
+    "var": -2.94,
+    "data": "11/12 11:39",
+    "emReais": 921.38
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 273.45,
+    "valor": 269.7,
     "fechAnterior": 275.55,
-    "var": -0.76,
-    "data": "11/12 09:37",
-    "emReais": 2072.97
+    "var": -2.12,
+    "data": "11/12 11:29",
+    "emReais": 2051.07
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.99,
-    "var": 0.12,
+    "valor": 25.09,
+    "var": 0.4,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.98,
+      "valor": 25.17,
       "data": "11/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.66
+    "emReais": 30.76
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 16.31,
-    "var": 0.93,
+    "valor": 16.08,
+    "var": -1.41,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 830,92/saca",
-      "valor": 13.85,
+      "obs": "Espírito Santo, R$ 803,59/saca",
+      "valor": 13.39,
       "data": "11/12/2026",
       "usada": true
      },
@@ -202,7 +202,7 @@
       "nome": "Agrolink",
       "obs": "Itamaraju, R$ 245,00/arroba (Bahia, fora do ES, só referência)",
       "valor": 16.33,
-      "data": "09/12/2026",
+      "data": "11/12/2026",
       "ref": true,
       "usada": false
      },
@@ -210,7 +210,7 @@
       "nome": "Agrolink",
       "obs": "Eunápolis, R$ 240,00/arroba (Bahia, fora do ES, só referência)",
       "valor": 16.0,
-      "data": "09/12/2026",
+      "data": "11/12/2026",
       "ref": true,
       "usada": false
      },
@@ -227,17 +227,17 @@
      "dolar": 5.7779,
      "quando": "11/12"
     },
-    "saca": 978.6
+    "saca": 964.8
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5178.0,
+    "valor": 5152.0,
     "fechAnterior": 5215.0,
-    "var": -0.71,
-    "data": "11/12 09:37",
-    "emReais": 29.68
+    "var": -1.21,
+    "data": "11/12 11:28",
+    "emReais": 29.62
    }
   }
  ],
