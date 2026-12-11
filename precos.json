@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-11T20:45:53Z",
+ "atualizadoEm": "2026-12-11T21:59:34Z",
  "dolar": {
-  "valor": 5.7545,
-  "var": -0.4,
+  "valor": 5.7439,
+  "var": -0.59,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "11/12 17:45",
+  "data": "11/12 18:57",
   "fechAnterior": 5.7779
  },
  "produtos": [
@@ -14,8 +14,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 788.0,
-    "var": -0.63,
+    "valor": 785.0,
+    "var": -0.38,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
@@ -28,8 +28,8 @@
      {
       "nome": "CCCV",
       "obs": "Vitória, tipo 7/8 (via Campo Vivo)",
-      "valor": 796.0,
-      "data": "10/12/2026",
+      "valor": 790.0,
+      "data": "11/12/2026",
       "usada": true
      },
      {
@@ -70,7 +70,7 @@
     "fechAnterior": 2752.0,
     "var": -3.92,
     "data": "11/12 14:29",
-    "emReais": 912.89
+    "emReais": 911.21
    }
   },
   {
@@ -79,8 +79,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1062.0,
-    "var": -1.94,
+    "valor": 1041.0,
+    "var": -1.98,
     "praca": "Vitória",
     "fontes": [
      {
@@ -93,8 +93,8 @@
      {
       "nome": "CCCV (via Campo Vivo)",
       "obs": "Arábica bebida rio, Vitória",
-      "valor": 1083.0,
-      "data": "10/12/2026",
+      "valor": 1041.0,
+      "data": "11/12/2026",
       "usada": true
      },
      {
@@ -120,7 +120,7 @@
     "fechAnterior": 275.55,
     "var": -2.2,
     "data": "11/12 15:29",
-    "emReais": 2051.4
+    "emReais": 2047.62
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.79
+    "emReais": 30.73
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -237,7 +237,7 @@
     "fechAnterior": 5215.0,
     "var": -1.23,
     "data": "11/12 15:29",
-    "emReais": 29.64
+    "emReais": 29.59
    }
   }
  ],
