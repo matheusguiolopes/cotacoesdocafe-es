@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-11T17:59:51Z",
+ "atualizadoEm": "2026-12-11T19:20:21Z",
  "dolar": {
-  "valor": 5.7438,
-  "var": -0.59,
+  "valor": 5.7453,
+  "var": -0.56,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "11/12 14:59",
+  "data": "11/12 16:20",
   "fechAnterior": 5.7779
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2752.0,
     "var": -3.92,
     "data": "11/12 14:29",
-    "emReais": 911.2
+    "emReais": 911.43
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 271.1,
+    "valor": 269.5,
     "fechAnterior": 275.55,
-    "var": -1.61,
-    "data": "11/12 14:39",
-    "emReais": 2059.74
+    "var": -2.2,
+    "data": "11/12 15:29",
+    "emReais": 2048.12
    }
   },
   {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 25.1,
+      "valor": 25.09,
       "data": "11/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.73
+    "emReais": 30.74
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 16.09,
-    "var": 0.06,
+    "valor": 17.72,
+    "var": 10.13,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 804,26/saca",
-      "valor": 13.4,
+      "obs": "Espírito Santo, R$ 1.000,36/saca",
+      "valor": 16.67,
       "data": "11/12/2026",
       "usada": true
      },
@@ -227,17 +227,17 @@
      "dolar": 5.7779,
      "quando": "11/12"
     },
-    "saca": 965.4
+    "saca": 1063.2
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5149.0,
+    "valor": 5151.0,
     "fechAnterior": 5215.0,
-    "var": -1.27,
-    "data": "11/12 14:39",
-    "emReais": 29.57
+    "var": -1.23,
+    "data": "11/12 15:29",
+    "emReais": 29.59
    }
   }
  ],
