@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-14T15:49:48Z",
+ "atualizadoEm": "2026-12-14T17:31:37Z",
  "dolar": {
-  "valor": 5.7673,
-  "var": 0.4,
+  "valor": 5.7823,
+  "var": 0.66,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "14/12 12:49",
+  "data": "14/12 14:31",
   "fechAnterior": 5.7445
  },
  "produtos": [
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2639.0,
+    "valor": 2609.0,
     "fechAnterior": 2636.0,
-    "var": 0.11,
-    "data": "14/12 12:38",
-    "emReais": 913.19
+    "var": -1.02,
+    "data": "14/12 14:20",
+    "emReais": 905.16
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 272.45,
+    "valor": 270.9,
     "fechAnterior": 273.1,
-    "var": -0.24,
-    "data": "14/12 12:29",
-    "emReais": 2078.47
+    "var": -0.81,
+    "data": "14/12 14:11",
+    "emReais": 2072.02
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.86
+    "emReais": 30.94
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5255.0,
+    "valor": 5290.0,
     "fechAnterior": 5164.0,
-    "var": 1.76,
-    "data": "14/12 12:29",
-    "emReais": 30.31
+    "var": 2.44,
+    "data": "14/12 14:11",
+    "emReais": 30.59
    }
   }
  ],
@@ -248,9 +248,9 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[ok]   Preço do Cacau: 1 valor(es)",
-  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
-  "[ok]   Campo Vivo: 3 valor(es)",
+  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
