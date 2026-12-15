@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-15T15:12:57Z",
+ "atualizadoEm": "2026-12-15T16:59:43Z",
  "dolar": {
-  "valor": 5.776,
-  "var": 0.1,
+  "valor": 5.7916,
+  "var": 0.37,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "15/12 12:12",
+  "data": "15/12 13:59",
   "fechAnterior": 5.7705
  },
  "produtos": [
@@ -14,15 +14,15 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 774.5,
-    "var": -0.32,
+    "valor": 764.5,
+    "var": -1.29,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "26 praças do ES, tipo 7",
-      "valor": 780.0,
-      "data": "14/12/2026",
+      "obs": "15 praças do ES, tipo 7",
+      "valor": 760.0,
+      "data": "15/12/2026",
       "usada": true
      },
      {
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2638.0,
+    "valor": 2628.0,
     "fechAnterior": 2607.0,
-    "var": 1.19,
-    "data": "15/12 12:02",
-    "emReais": 914.23
+    "var": 0.81,
+    "data": "15/12 13:47",
+    "emReais": 913.22
    }
   },
   {
@@ -79,14 +79,14 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1038.0,
-    "var": 0.68,
+    "valor": 1045.0,
+    "var": 0.67,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "valor": 1031.0,
+      "valor": 1045.0,
       "data": "15/12/2026",
       "usada": true
      },
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 275.45,
+    "valor": 271.8,
     "fechAnterior": 270.7,
-    "var": 1.75,
-    "data": "15/12 11:52",
-    "emReais": 2104.53
+    "var": 0.41,
+    "data": "15/12 13:39",
+    "emReais": 2082.25
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.95,
-    "var": 0.36,
+    "valor": 24.86,
+    "var": -0.36,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 25.14,
+      "valor": 24.97,
       "data": "15/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.9
+    "emReais": 30.99
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,7 +180,7 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 17.92,
+    "valor": 17.88,
     "var": -0.22,
     "praca": "ES",
     "fontes": [
@@ -193,16 +193,16 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.023,91/saca",
-      "valor": 17.07,
+      "obs": "Espírito Santo, R$ 1.019,21/saca",
+      "valor": 16.99,
       "data": "15/12/2026",
       "usada": true
      },
      {
       "nome": "Agrolink",
-      "obs": "Itamaraju, R$ 237,50/arroba (Bahia, fora do ES, só referência)",
-      "valor": 15.83,
-      "data": "14/12/2026",
+      "obs": "Itamaraju, R$ 240,00/arroba (Bahia, fora do ES, só referência)",
+      "valor": 16.0,
+      "data": "15/12/2026",
       "ref": true,
       "usada": false
      },
@@ -227,17 +227,17 @@
      "dolar": 5.7705,
      "quando": "15/12"
     },
-    "saca": 1075.2
+    "saca": 1072.8
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5208.0,
+    "valor": 5177.0,
     "fechAnterior": 5288.0,
-    "var": -1.51,
-    "data": "15/12 11:52",
-    "emReais": 30.08
+    "var": -2.1,
+    "data": "15/12 13:39",
+    "emReais": 29.98
    }
   }
  ],
@@ -254,7 +254,7 @@
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
-  "[erro] IPC pimenta: HTTPError: HTTP Error 508: Loop Detected",
+  "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
  ]
 }
