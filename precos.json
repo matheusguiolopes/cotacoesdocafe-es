@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-15T16:59:43Z",
+ "atualizadoEm": "2026-12-15T18:22:04Z",
  "dolar": {
-  "valor": 5.7916,
-  "var": 0.37,
+  "valor": 5.7827,
+  "var": 0.21,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "15/12 13:59",
+  "data": "15/12 15:22",
   "fechAnterior": 5.7705
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2607.0,
     "var": 0.81,
     "data": "15/12 13:47",
-    "emReais": 913.22
+    "emReais": 911.82
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 271.8,
+    "valor": 271.85,
     "fechAnterior": 270.7,
-    "var": 0.41,
-    "data": "15/12 13:39",
-    "emReais": 2082.25
+    "var": 0.42,
+    "data": "15/12 15:01",
+    "emReais": 2079.43
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.99
+    "emReais": 30.94
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5177.0,
+    "valor": 5158.0,
     "fechAnterior": 5288.0,
-    "var": -2.1,
-    "data": "15/12 13:39",
-    "emReais": 29.98
+    "var": -2.46,
+    "data": "15/12 15:01",
+    "emReais": 29.83
    }
   }
  ],
@@ -248,11 +248,11 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[ok]   Preço do Cacau: 1 valor(es)",
-  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
-  "[ok]   Campo Vivo: 3 valor(es)",
+  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
   "[ok]   Dólar: 1 valor(es)",
-  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
+  "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
