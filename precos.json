@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-15T21:02:16Z",
+ "atualizadoEm": "2026-12-15T22:45:51Z",
  "dolar": {
-  "valor": 5.7791,
-  "var": 0.15,
+  "valor": 5.78,
+  "var": 0.16,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "15/12 18:02",
+  "data": "15/12 19:45",
   "fechAnterior": 5.7705
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2607.0,
     "var": 1.07,
     "data": "15/12 14:29",
-    "emReais": 913.68
+    "emReais": 913.82
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 270.7,
     "var": 0.04,
     "data": "15/12 15:29",
-    "emReais": 2070.11
+    "emReais": 2070.43
    }
   },
   {
@@ -193,7 +193,7 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.016,96/saca",
+      "obs": "Espírito Santo, R$ 1.016,87/saca",
       "valor": 16.95,
       "data": "15/12/2026",
       "usada": true
@@ -237,7 +237,7 @@
     "fechAnterior": 5288.0,
     "var": -2.29,
     "data": "15/12 15:29",
-    "emReais": 29.86
+    "emReais": 29.87
    }
   }
  ],
