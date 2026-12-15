@@ -1,11 +1,11 @@
 {
- "atualizadoEm": "2026-12-14T21:35:29Z",
+ "atualizadoEm": "2026-12-15T11:35:30Z",
  "dolar": {
-  "valor": 5.7705,
-  "var": 0.45,
+  "valor": 5.7718,
+  "var": 0.02,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "14/12 18:30",
-  "fechAnterior": 5.7445
+  "data": "15/12 08:34",
+  "fechAnterior": 5.7705
  },
  "produtos": [
   {
@@ -20,7 +20,7 @@
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "15 praças do ES, tipo 7",
+      "obs": "26 praças do ES, tipo 7",
       "valor": 780.0,
       "data": "14/12/2026",
       "usada": true
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2604.0,
-    "fechAnterior": 2636.0,
-    "var": -1.21,
-    "data": "14/12 14:29",
-    "emReais": 901.58
+    "valor": 2596.0,
+    "fechAnterior": 2607.0,
+    "var": -0.42,
+    "data": "15/12 08:21",
+    "emReais": 899.02
    }
   },
   {
@@ -87,7 +87,7 @@
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
       "valor": 1031.0,
-      "data": "14/12/2026",
+      "data": "15/12/2026",
       "usada": true
      },
      {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 270.7,
-    "fechAnterior": 273.1,
-    "var": -0.88,
-    "data": "14/12 15:29",
-    "emReais": 2066.27
+    "valor": 275.4,
+    "fechAnterior": 270.7,
+    "var": 1.74,
+    "data": "15/12 08:15",
+    "emReais": 2102.61
    }
   },
   {
@@ -129,23 +129,23 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 25.07,
-    "var": -0.08,
+    "valor": 25.14,
+    "var": 0.28,
     "praca": "ES",
     "fontes": [
-     {
-      "nome": "Campo Vivo",
-      "obs": "Pimenta-do-reino ES",
-      "valor": 25.0,
-      "data": "07/12/2026",
-      "usada": true
-     },
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
       "valor": 25.14,
       "data": "14/12/2026",
       "usada": true
+     },
+     {
+      "nome": "Campo Vivo",
+      "obs": "Pimenta-do-reino ES",
+      "valor": 25.0,
+      "data": "07/12/2026",
+      "usada": false
      },
      {
       "nome": "Cooabriel",
@@ -158,8 +158,8 @@
     ],
     "ref": {
      "bolsa": 5350.0,
-     "dolar": 5.7445,
-     "quando": "14/12"
+     "dolar": 5.7705,
+     "quando": "15/12"
     }
    },
    "bolsa": {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.87
+    "emReais": 30.88
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5297.0,
-    "fechAnterior": 5164.0,
-    "var": 2.58,
-    "data": "14/12 15:29",
-    "emReais": 30.57
+    "valor": 5201.0,
+    "fechAnterior": 5288.0,
+    "var": -1.65,
+    "data": "15/12 08:15",
+    "emReais": 30.02
    }
   }
  ],
@@ -248,9 +248,9 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[ok]   Preço do Cacau: 1 valor(es)",
-  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
-  "[ok]   Campo Vivo: 3 valor(es)",
+  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
