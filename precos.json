@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-15T11:35:30Z",
+ "atualizadoEm": "2026-12-15T13:26:44Z",
  "dolar": {
-  "valor": 5.7718,
-  "var": 0.02,
+  "valor": 5.7819,
+  "var": 0.2,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "15/12 08:34",
+  "data": "15/12 10:26",
   "fechAnterior": 5.7705
  },
  "produtos": [
@@ -14,8 +14,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 777.0,
-    "var": -1.02,
+    "valor": 774.5,
+    "var": -0.32,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
@@ -28,8 +28,8 @@
      {
       "nome": "CCCV",
       "obs": "Vitória, tipo 7/8 (via Campo Vivo)",
-      "valor": 774.0,
-      "data": "14/12/2026",
+      "valor": 769.0,
+      "data": "15/12/2026",
       "usada": true
      },
      {
@@ -57,20 +57,20 @@
      }
     ],
     "ref": {
-     "bolsa": 2636.0,
-     "dolar": 5.7445,
-     "quando": "14/12"
+     "bolsa": 2607.0,
+     "dolar": 5.7705,
+     "quando": "15/12"
     }
    },
    "bolsa": {
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2596.0,
+    "valor": 2627.0,
     "fechAnterior": 2607.0,
-    "var": -0.42,
-    "data": "15/12 08:21",
-    "emReais": 899.02
+    "var": 0.77,
+    "data": "15/12 10:16",
+    "emReais": 911.34
    }
   },
   {
@@ -79,8 +79,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1031.0,
-    "var": -0.48,
+    "valor": 1038.0,
+    "var": 0.68,
     "praca": "Vitória",
     "fontes": [
      {
@@ -93,8 +93,8 @@
      {
       "nome": "CCCV (via Campo Vivo)",
       "obs": "Arábica bebida rio, Vitória",
-      "valor": 1031.0,
-      "data": "14/12/2026",
+      "valor": 1045.0,
+      "data": "15/12/2026",
       "usada": true
      },
      {
@@ -107,20 +107,20 @@
      }
     ],
     "ref": {
-     "bolsa": 273.1,
-     "dolar": 5.7445,
-     "quando": "14/12"
+     "bolsa": 270.7,
+     "dolar": 5.7705,
+     "quando": "15/12"
     }
    },
    "bolsa": {
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 275.4,
+    "valor": 273.6,
     "fechAnterior": 270.7,
-    "var": 1.74,
-    "data": "15/12 08:15",
-    "emReais": 2102.61
+    "var": 1.07,
+    "data": "15/12 10:06",
+    "emReais": 2092.53
    }
   },
   {
@@ -129,23 +129,23 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 25.14,
-    "var": 0.28,
+    "valor": 24.86,
+    "var": -1.11,
     "praca": "ES",
     "fontes": [
      {
-      "nome": "Painel do Produtor",
-      "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 25.14,
-      "data": "14/12/2026",
+      "nome": "Campo Vivo",
+      "obs": "Pimenta-do-reino ES",
+      "valor": 24.75,
+      "data": "15/12/2026",
       "usada": true
      },
      {
-      "nome": "Campo Vivo",
-      "obs": "Pimenta-do-reino ES",
-      "valor": 25.0,
-      "data": "07/12/2026",
-      "usada": false
+      "nome": "Painel do Produtor",
+      "obs": "Média Vitória (via Erasmo Agro)",
+      "valor": 24.97,
+      "data": "15/12/2026",
+      "usada": true
      },
      {
       "nome": "Cooabriel",
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.88
+    "emReais": 30.93
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 18.2,
-    "var": -0.27,
+    "valor": 17.96,
+    "var": -1.32,
     "praca": "ES",
     "fontes": [
      {
@@ -193,9 +193,9 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.057,07/saca",
-      "valor": 17.62,
-      "data": "14/12/2026",
+      "obs": "Espírito Santo, R$ 1.029,89/saca",
+      "valor": 17.16,
+      "data": "15/12/2026",
       "usada": true
      },
      {
@@ -223,21 +223,21 @@
      }
     ],
     "ref": {
-     "bolsa": 5164.0,
-     "dolar": 5.7445,
-     "quando": "14/12"
+     "bolsa": 5288.0,
+     "dolar": 5.7705,
+     "quando": "15/12"
     },
-    "saca": 1092.0
+    "saca": 1077.6
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5201.0,
+    "valor": 5195.0,
     "fechAnterior": 5288.0,
-    "var": -1.65,
-    "data": "15/12 08:15",
-    "emReais": 30.02
+    "var": -1.76,
+    "data": "15/12 10:06",
+    "emReais": 30.04
    }
   }
  ],
@@ -248,9 +248,9 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[ok]   Preço do Cacau: 1 valor(es)",
+  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
+  "[ok]   Campo Vivo: 3 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
