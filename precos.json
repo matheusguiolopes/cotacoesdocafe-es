@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-16T19:13:22Z",
+ "atualizadoEm": "2026-12-16T19:59:38Z",
  "dolar": {
-  "valor": 5.7685,
-  "var": -0.2,
+  "valor": 5.777,
+  "var": -0.05,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "16/12 16:13",
+  "data": "16/12 16:59",
   "fechAnterior": 5.78
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2634.0,
     "var": 2.24,
     "data": "16/12 14:29",
-    "emReais": 932.07
+    "emReais": 933.45
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 272.7,
     "var": 0.28,
     "data": "16/12 15:29",
-    "emReais": 2086.53
+    "emReais": 2089.61
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.73,
-    "var": -0.16,
+    "valor": 24.71,
+    "var": -0.08,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.7,
+      "valor": 24.68,
       "data": "16/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.86
+    "emReais": 30.91
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -237,7 +237,7 @@
     "fechAnterior": 5174.0,
     "var": 0.25,
     "data": "16/12 15:29",
-    "emReais": 29.92
+    "emReais": 29.97
    }
   }
  ],
