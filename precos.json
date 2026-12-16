@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-16T19:59:38Z",
+ "atualizadoEm": "2026-12-16T20:41:15Z",
  "dolar": {
-  "valor": 5.777,
-  "var": -0.05,
+  "valor": 5.77,
+  "var": -0.17,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "16/12 16:59",
+  "data": "16/12 17:41",
   "fechAnterior": 5.78
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2634.0,
     "var": 2.24,
     "data": "16/12 14:29",
-    "emReais": 933.45
+    "emReais": 932.32
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 272.7,
     "var": 0.28,
     "data": "16/12 15:29",
-    "emReais": 2089.61
+    "emReais": 2087.08
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.71,
-    "var": -0.08,
+    "valor": 24.7,
+    "var": -0.04,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.68,
+      "valor": 24.66,
       "data": "16/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.91
+    "emReais": 30.87
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 41.55,
-    "var": -0.22,
+    "valor": 41.59,
+    "var": 0.1,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.026,65/saca",
-      "valor": 17.11,
+      "obs": "Espírito Santo, R$ 1.030,33/saca",
+      "valor": 17.17,
       "data": "16/12/2026",
       "usada": true
      },
@@ -227,7 +227,7 @@
      "dolar": 5.78,
      "quando": "16/12"
     },
-    "saca": 2493.0
+    "saca": 2495.4
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
@@ -237,7 +237,7 @@
     "fechAnterior": 5174.0,
     "var": 0.25,
     "data": "16/12 15:29",
-    "emReais": 29.97
+    "emReais": 29.93
    }
   }
  ],
