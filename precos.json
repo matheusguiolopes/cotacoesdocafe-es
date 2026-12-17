@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-17T12:40:20Z",
+ "atualizadoEm": "2026-12-17T13:50:52Z",
  "dolar": {
-  "valor": 5.7316,
-  "var": -0.52,
+  "valor": 5.7347,
+  "var": -0.46,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "17/12 09:40",
+  "data": "17/12 10:50",
   "fechAnterior": 5.7613
  },
  "produtos": [
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2691.0,
+    "valor": 2688.0,
     "fechAnterior": 2674.0,
-    "var": 0.64,
-    "data": "17/12 09:30",
-    "emReais": 925.42
+    "var": 0.52,
+    "data": "17/12 10:40",
+    "emReais": 924.89
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 277.9,
+    "valor": 278.6,
     "fechAnterior": 272.5,
-    "var": 1.98,
-    "data": "17/12 09:20",
-    "emReais": 2106.92
+    "var": 2.24,
+    "data": "17/12 10:30",
+    "emReais": 2113.37
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.47,
-    "var": -0.61,
+    "valor": 24.74,
+    "var": 1.1,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.19,
+      "valor": 24.74,
       "data": "17/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.66
+    "emReais": 30.68
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5301.0,
+    "valor": 5338.0,
     "fechAnterior": 5195.0,
-    "var": 2.04,
-    "data": "17/12 09:20",
-    "emReais": 30.38
+    "var": 2.75,
+    "data": "17/12 10:30",
+    "emReais": 30.61
    }
   }
  ],
