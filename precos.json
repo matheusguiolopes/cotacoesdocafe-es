@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-17T18:04:50Z",
+ "atualizadoEm": "2026-12-17T19:15:46Z",
  "dolar": {
-  "valor": 5.6963,
-  "var": -1.13,
+  "valor": 5.6691,
+  "var": -1.6,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "17/12 15:04",
+  "data": "17/12 16:15",
   "fechAnterior": 5.7613
  },
  "produtos": [
@@ -14,15 +14,15 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 764.5,
-    "var": -1.29,
+    "valor": 767.0,
+    "var": 0.33,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "26 praças do ES, tipo 7",
-      "valor": 760.0,
-      "data": "16/12/2026",
+      "obs": "15 praças do ES, tipo 7",
+      "valor": 765.0,
+      "data": "17/12/2026",
       "usada": true
      },
      {
@@ -57,9 +57,9 @@
      }
     ],
     "ref": {
-     "bolsa": 2607.0,
-     "dolar": 5.7705,
-     "quando": "15/12"
+     "bolsa": 2674.0,
+     "dolar": 5.7613,
+     "quando": "17/12"
     }
    },
    "bolsa": {
@@ -70,7 +70,7 @@
     "fechAnterior": 2674.0,
     "var": 1.23,
     "data": "17/12 14:29",
-    "emReais": 925.19
+    "emReais": 920.78
    }
   },
   {
@@ -79,14 +79,14 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1042.0,
-    "var": -0.95,
+    "valor": 1025.0,
+    "var": -1.63,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "valor": 1059.0,
+      "valor": 1025.0,
       "data": "17/12/2026",
       "usada": true
      },
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 280.0,
+    "valor": 282.6,
     "fechAnterior": 272.5,
-    "var": 2.75,
-    "data": "17/12 14:44",
-    "emReais": 2109.77
+    "var": 3.71,
+    "data": "17/12 15:29",
+    "emReais": 2119.19
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.65,
-    "var": -0.2,
+    "valor": 24.63,
+    "var": -0.08,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.55,
+      "valor": 24.52,
       "data": "17/12/2026",
       "usada": true
      },
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.48
+    "emReais": 30.33
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -200,9 +200,9 @@
      },
      {
       "nome": "Agrolink",
-      "obs": "Itamaraju, R$ 242,00/arroba (Bahia, fora do ES, só referência)",
-      "valor": 16.13,
-      "data": "16/12/2026",
+      "obs": "Itamaraju, R$ 243,75/arroba (Bahia, fora do ES, só referência)",
+      "valor": 16.25,
+      "data": "17/12/2026",
       "ref": true,
       "usada": false
      },
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5422.0,
+    "valor": 5420.0,
     "fechAnterior": 5195.0,
-    "var": 4.37,
-    "data": "17/12 14:44",
-    "emReais": 30.89
+    "var": 4.33,
+    "data": "17/12 15:29",
+    "emReais": 30.73
    }
   }
  ],
