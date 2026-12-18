@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-18T18:46:13Z",
+ "atualizadoEm": "2026-12-18T19:38:41Z",
  "dolar": {
-  "valor": 5.6607,
-  "var": -0.1,
+  "valor": 5.6592,
+  "var": -0.13,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "18/12 15:46",
+  "data": "18/12 16:38",
   "fechAnterior": 5.6664
  },
  "produtos": [
@@ -14,15 +14,15 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 767.0,
+    "valor": 769.5,
     "var": 0.33,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "26 praças do ES, tipo 7",
-      "valor": 765.0,
-      "data": "17/12/2026",
+      "obs": "15 praças do ES, tipo 7",
+      "valor": 770.0,
+      "data": "18/12/2026",
       "usada": true
      },
      {
@@ -57,9 +57,9 @@
      }
     ],
     "ref": {
-     "bolsa": 2674.0,
-     "dolar": 5.7613,
-     "quando": "17/12"
+     "bolsa": 2710.0,
+     "dolar": 5.6664,
+     "quando": "18/12"
     }
    },
    "bolsa": {
@@ -70,7 +70,7 @@
     "fechAnterior": 2710.0,
     "var": 1.92,
     "data": "18/12 14:29",
-    "emReais": 938.09
+    "emReais": 937.84
    }
   },
   {
@@ -79,14 +79,14 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1025.0,
-    "var": -1.63,
+    "valor": 1045.5,
+    "var": 2.0,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "valor": 1025.0,
+      "valor": 1066.0,
       "data": "18/12/2026",
       "usada": true
      },
@@ -107,9 +107,9 @@
      }
     ],
     "ref": {
-     "bolsa": 272.5,
-     "dolar": 5.7613,
-     "quando": "17/12"
+     "bolsa": 279.1,
+     "dolar": 5.6664,
+     "quando": "18/12"
     }
    },
    "bolsa": {
@@ -119,8 +119,8 @@
     "valor": 287.25,
     "fechAnterior": 279.1,
     "var": 2.92,
-    "data": "18/12 15:26",
-    "emReais": 2150.87
+    "data": "18/12 15:29",
+    "emReais": 2150.3
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.87,
-    "var": -0.16,
+    "valor": 24.85,
+    "var": -0.08,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 24.99,
+      "valor": 24.95,
       "data": "18/12/2026",
       "usada": true
      },
@@ -180,29 +180,29 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 42.54,
-    "var": -0.7,
+    "valor": 47.76,
+    "var": 12.27,
     "praca": "ES",
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "Linhares, R$ 990,00/arroba",
-      "valor": 66.0,
-      "data": "15/12/2026",
+      "obs": "Linhares, R$ 1144,70/arroba",
+      "valor": 76.31,
+      "data": "18/12/2026",
       "usada": true
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.144,70/saca",
-      "valor": 19.08,
+      "obs": "Espírito Santo, R$ 1.151,81/saca",
+      "valor": 19.2,
       "data": "18/12/2026",
       "usada": true
      },
      {
       "nome": "Agrolink",
-      "obs": "Itamaraju, R$ 243,75/arroba (Bahia, fora do ES, só referência)",
-      "valor": 16.25,
-      "data": "17/12/2026",
+      "obs": "Itamaraju, R$ 247,50/arroba (Bahia, fora do ES, só referência)",
+      "valor": 16.5,
+      "data": "18/12/2026",
       "ref": true,
       "usada": false
      },
@@ -227,17 +227,17 @@
      "dolar": 5.6664,
      "quando": "18/12"
     },
-    "saca": 2552.4
+    "saca": 2865.6
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5598.0,
+    "valor": 5595.0,
     "fechAnterior": 5398.0,
-    "var": 3.71,
-    "data": "18/12 15:26",
-    "emReais": 31.69
+    "var": 3.65,
+    "data": "18/12 15:29",
+    "emReais": 31.66
    }
   }
  ],
@@ -248,9 +248,9 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[ok]   Preço do Cacau: 1 valor(es)",
+  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
+  "[ok]   Campo Vivo: 3 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
