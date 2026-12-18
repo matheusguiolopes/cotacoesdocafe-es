@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-18T16:29:58Z",
+ "atualizadoEm": "2026-12-18T17:10:39Z",
  "dolar": {
-  "valor": 5.6665,
-  "var": 0.0,
+  "valor": 5.6681,
+  "var": 0.03,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "18/12 13:29",
+  "data": "18/12 14:10",
   "fechAnterior": 5.6664
  },
  "produtos": [
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2764.0,
+    "valor": 2759.0,
     "fechAnterior": 2710.0,
-    "var": 1.99,
-    "data": "18/12 13:19",
-    "emReais": 939.73
+    "var": 1.81,
+    "data": "18/12 13:59",
+    "emReais": 938.3
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 288.85,
+    "valor": 287.4,
     "fechAnterior": 279.1,
-    "var": 3.49,
-    "data": "18/12 13:09",
-    "emReais": 2165.07
+    "var": 2.97,
+    "data": "18/12 13:50",
+    "emReais": 2154.81
    }
   },
   {
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5567.0,
+    "valor": 5577.0,
     "fechAnterior": 5398.0,
-    "var": 3.13,
-    "data": "18/12 13:09",
-    "emReais": 31.55
+    "var": 3.32,
+    "data": "18/12 13:50",
+    "emReais": 31.61
    }
   }
  ],
