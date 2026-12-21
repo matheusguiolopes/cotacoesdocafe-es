@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-21T14:46:17Z",
+ "atualizadoEm": "2026-12-21T15:42:39Z",
  "dolar": {
-  "valor": 5.6737,
-  "var": -0.08,
+  "valor": 5.6844,
+  "var": 0.11,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "21/12 11:46",
+  "data": "21/12 12:42",
   "fechAnterior": 5.6782
  },
  "produtos": [
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2766.0,
+    "valor": 2780.0,
     "fechAnterior": 2753.0,
-    "var": 0.47,
-    "data": "21/12 11:33",
-    "emReais": 941.61
+    "var": 0.98,
+    "data": "21/12 12:31",
+    "emReais": 948.16
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 284.7,
+    "valor": 283.85,
     "fechAnterior": 286.3,
-    "var": -0.56,
-    "data": "21/12 11:25",
-    "emReais": 2136.67
+    "var": -0.86,
+    "data": "21/12 12:22",
+    "emReais": 2134.31
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.35
+    "emReais": 30.41
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -202,7 +202,7 @@
       "nome": "Agrolink",
       "obs": "Itamaraju, R$ 247,50/arroba (Bahia, fora do ES, só referência)",
       "valor": 16.5,
-      "data": "18/12/2026",
+      "data": "21/12/2026",
       "ref": true,
       "usada": false
      },
@@ -233,18 +233,18 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5661.0,
+    "valor": 5701.0,
     "fechAnterior": 5575.0,
-    "var": 1.54,
-    "data": "21/12 11:26",
-    "emReais": 32.12
+    "var": 2.26,
+    "data": "21/12 12:22",
+    "emReais": 32.41
    }
   }
  ],
  "log": [
   "[ok]   Agrolink conilon: 1 valor(es)",
   "[ok]   Agrolink ES (arábica rio): 1 valor(es)",
-  "[ok]   Agrolink cacau: 0 valor(es)",
+  "[ok]   Agrolink cacau: 3 valor(es)",
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
