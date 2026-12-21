@@ -1,11 +1,11 @@
 {
- "atualizadoEm": "2026-12-18T22:00:27Z",
+ "atualizadoEm": "2026-12-21T10:45:38Z",
  "dolar": {
-  "valor": 5.6504,
-  "var": -0.28,
+  "valor": 5.6522,
+  "var": -0.46,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "18/12 19:00",
-  "fechAnterior": 5.6664
+  "data": "21/12 07:00",
+  "fechAnterior": 5.6782
  },
  "produtos": [
   {
@@ -14,13 +14,13 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 769.5,
-    "var": 0.33,
+    "valor": 781.0,
+    "var": 1.49,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
       "nome": "Agrolink",
-      "obs": "15 praças do ES, tipo 7",
+      "obs": "26 praças do ES, tipo 7",
       "valor": 770.0,
       "data": "18/12/2026",
       "usada": true
@@ -28,8 +28,8 @@
      {
       "nome": "CCCV",
       "obs": "Vitória, tipo 7/8 (via Campo Vivo)",
-      "valor": 769.0,
-      "data": "15/12/2026",
+      "valor": 792.0,
+      "data": "21/12/2026",
       "usada": true
      },
      {
@@ -57,20 +57,20 @@
      }
     ],
     "ref": {
-     "bolsa": 2710.0,
-     "dolar": 5.6664,
-     "quando": "18/12"
+     "bolsa": 2753.0,
+     "dolar": 5.6782,
+     "quando": "21/12"
     }
    },
    "bolsa": {
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2762.0,
-    "fechAnterior": 2710.0,
-    "var": 1.92,
-    "data": "18/12 14:29",
-    "emReais": 936.38
+    "valor": 2754.0,
+    "fechAnterior": 2753.0,
+    "var": 0.04,
+    "data": "21/12 07:32",
+    "emReais": 933.97
    }
   },
   {
@@ -79,22 +79,22 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1045.5,
-    "var": 2.0,
+    "valor": 1076.0,
+    "var": 2.92,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
       "valor": 1066.0,
-      "data": "18/12/2026",
+      "data": "21/12/2026",
       "usada": true
      },
      {
       "nome": "CCCV (via Campo Vivo)",
       "obs": "Arábica bebida rio, Vitória",
-      "valor": 1025.0,
-      "data": "17/12/2026",
+      "valor": 1086.0,
+      "data": "21/12/2026",
       "usada": true
      },
      {
@@ -107,20 +107,20 @@
      }
     ],
     "ref": {
-     "bolsa": 279.1,
-     "dolar": 5.6664,
-     "quando": "18/12"
+     "bolsa": 286.3,
+     "dolar": 5.6782,
+     "quando": "21/12"
     }
    },
    "bolsa": {
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 287.25,
-    "fechAnterior": 279.1,
-    "var": 2.92,
-    "data": "18/12 15:29",
-    "emReais": 2146.96
+    "valor": 281.6,
+    "fechAnterior": 286.3,
+    "var": -1.64,
+    "data": "21/12 07:25",
+    "emReais": 2105.4
    }
   },
   {
@@ -129,15 +129,15 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.85,
-    "var": -0.08,
+    "valor": 24.73,
+    "var": -0.48,
     "praca": "ES",
     "fontes": [
      {
       "nome": "Campo Vivo",
       "obs": "Pimenta-do-reino ES",
-      "valor": 24.75,
-      "data": "15/12/2026",
+      "valor": 24.5,
+      "data": "21/12/2026",
       "usada": true
      },
      {
@@ -158,8 +158,8 @@
     ],
     "ref": {
      "bolsa": 5350.0,
-     "dolar": 5.6664,
-     "quando": "18/12"
+     "dolar": 5.6782,
+     "quando": "21/12"
     }
    },
    "bolsa": {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.23
+    "emReais": 30.24
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -195,7 +195,7 @@
       "nome": "Preço do Cacau",
       "obs": "Espírito Santo, R$ 1.160,01/saca",
       "valor": 19.33,
-      "data": "18/12/2026",
+      "data": "21/12/2026",
       "usada": true
      },
      {
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5595.0,
-    "fechAnterior": 5398.0,
-    "var": 3.65,
-    "data": "18/12 15:29",
-    "emReais": 31.61
+    "valor": 5583.0,
+    "fechAnterior": 5575.0,
+    "var": 0.14,
+    "data": "21/12 07:25",
+    "emReais": 31.56
    }
   }
  ],
