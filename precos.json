@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-21T19:38:45Z",
+ "atualizadoEm": "2026-12-21T20:32:03Z",
  "dolar": {
-  "valor": 5.6557,
-  "var": -0.4,
+  "valor": 5.6536,
+  "var": -0.43,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "21/12 16:38",
+  "data": "21/12 17:31",
   "fechAnterior": 5.6782
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2753.0,
     "var": 1.6,
     "data": "21/12 14:29",
-    "emReais": 949.14
+    "emReais": 948.79
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 286.3,
     "var": 0.52,
     "data": "21/12 15:29",
-    "emReais": 2153.09
+    "emReais": 2152.29
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.26
+    "emReais": 30.25
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 48.25,
-    "var": 0.33,
+    "valor": 48.26,
+    "var": 0.02,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.211,69/saca",
-      "valor": 20.19,
+      "obs": "Espírito Santo, R$ 1.212,28/saca",
+      "valor": 20.2,
       "data": "21/12/2026",
       "usada": true
      },
@@ -227,7 +227,7 @@
      "dolar": 5.6782,
      "quando": "21/12"
     },
-    "saca": 2895.0
+    "saca": 2895.6
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
@@ -237,7 +237,7 @@
     "fechAnterior": 5575.0,
     "var": 3.25,
     "data": "21/12 15:29",
-    "emReais": 32.55
+    "emReais": 32.54
    }
   }
  ],
