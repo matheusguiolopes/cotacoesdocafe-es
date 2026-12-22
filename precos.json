@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-22T18:39:53Z",
+ "atualizadoEm": "2026-12-22T19:45:37Z",
  "dolar": {
-  "valor": 5.6518,
-  "var": 0.18,
+  "valor": 5.6545,
+  "var": 0.22,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "22/12 15:39",
+  "data": "22/12 16:45",
   "fechAnterior": 5.6419
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2802.0,
     "var": 1.0,
     "data": "22/12 14:29",
-    "emReais": 959.68
+    "emReais": 960.13
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 281.8,
+    "valor": 282.05,
     "fechAnterior": 286.35,
-    "var": -1.59,
-    "data": "22/12 15:19",
-    "emReais": 2106.75
+    "var": -1.5,
+    "data": "22/12 15:29",
+    "emReais": 2109.62
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.24
+    "emReais": 30.25
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -233,10 +233,10 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5740.0,
+    "valor": 5737.0,
     "fechAnterior": 5710.0,
-    "var": 0.53,
-    "data": "22/12 15:19",
+    "var": 0.47,
+    "data": "22/12 15:29",
     "emReais": 32.44
    }
   }
@@ -248,9 +248,9 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[ok]   Preço do Cacau: 1 valor(es)",
-  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
-  "[ok]   Campo Vivo: 2 valor(es)",
+  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
