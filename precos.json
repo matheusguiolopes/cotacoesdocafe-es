@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-23T13:53:23Z",
+ "atualizadoEm": "2026-12-23T14:47:03Z",
  "dolar": {
-  "valor": 5.6612,
-  "var": 0.33,
+  "valor": 5.6545,
+  "var": 0.22,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "23/12 10:53",
+  "data": "23/12 11:46",
   "fechAnterior": 5.6423
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2823.0,
     "var": 0.5,
     "data": "23/12 09:33",
-    "emReais": 963.65
+    "emReais": 962.51
    }
   },
   {
@@ -79,14 +79,14 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1110.0,
-    "var": 1.09,
+    "valor": 1107.0,
+    "var": -0.27,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "valor": 1110.0,
+      "valor": 1104.0,
       "data": "23/12/2026",
       "usada": true
      },
@@ -107,20 +107,20 @@
      }
     ],
     "ref": {
-     "bolsa": 286.35,
-     "dolar": 5.6419,
-     "quando": "22/12"
+     "bolsa": 280.4,
+     "dolar": 5.6423,
+     "quando": "23/12"
     }
    },
    "bolsa": {
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 286.1,
+    "valor": 285.65,
     "fechAnterior": 280.4,
-    "var": 2.03,
-    "data": "23/12 10:33",
-    "emReais": 2142.45
+    "var": 1.87,
+    "data": "23/12 11:26",
+    "emReais": 2136.55
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.29
+    "emReais": 30.25
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -200,9 +200,9 @@
      },
      {
       "nome": "Agrolink",
-      "obs": "Itamaraju, R$ 247,50/arroba (Bahia, fora do ES, só referência)",
-      "valor": 16.5,
-      "data": "21/12/2026",
+      "obs": "Itamaraju, R$ 277,50/arroba (Bahia, fora do ES, só referência)",
+      "valor": 18.5,
+      "data": "23/12/2026",
       "ref": true,
       "usada": false
      },
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5775.0,
+    "valor": 5761.0,
     "fechAnterior": 5752.0,
-    "var": 0.4,
-    "data": "23/12 10:33",
-    "emReais": 32.69
+    "var": 0.16,
+    "data": "23/12 11:26",
+    "emReais": 32.58
    }
   }
  ],
@@ -248,9 +248,9 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[ok]   Preço do Cacau: 1 valor(es)",
-  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
-  "[ok]   Campo Vivo: 2 valor(es)",
+  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
   "[ok]   Dólar: 1 valor(es)",
   "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
