@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-24T12:46:12Z",
+ "atualizadoEm": "2026-12-24T13:53:03Z",
  "dolar": {
   "valor": 5.6474,
   "var": 0.02,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "24/12 09:30",
+  "data": "24/12 09:53",
   "fechAnterior": 5.6463
  },
  "produtos": [
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 293.0,
+    "valor": 294.45,
     "fechAnterior": 295.45,
-    "var": -0.83,
-    "data": "24/12 09:25",
-    "emReais": 2188.77
+    "var": -0.34,
+    "data": "24/12 10:32",
+    "emReais": 2199.6
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 23.75,
-    "var": -4.31,
+    "valor": 24.9,
+    "var": 4.84,
     "praca": "ES",
     "fontes": [
      {
@@ -143,7 +143,7 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 23.0,
+      "valor": 25.3,
       "data": "24/12/2026",
       "usada": true
      },
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5774.0,
+    "valor": 5733.0,
     "fechAnterior": 5730.0,
-    "var": 0.77,
-    "data": "24/12 09:24",
-    "emReais": 32.61
+    "var": 0.05,
+    "data": "24/12 10:32",
+    "emReais": 32.38
    }
   }
  ],
