@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T20:32:11Z",
+ "atualizadoEm": "2026-12-24T21:29:08Z",
  "dolar": {
   "valor": 5.6474,
   "var": 0.02,
@@ -14,8 +14,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 788.5,
-    "var": 0.64,
+    "valor": 795.0,
+    "var": 0.82,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
@@ -28,8 +28,8 @@
      {
       "nome": "CCCV",
       "obs": "Vitória, tipo 7/8 (via Campo Vivo)",
-      "valor": 787.0,
-      "data": "22/12/2026",
+      "valor": 800.0,
+      "data": "24/12/2026",
       "usada": true
      },
      {
@@ -57,9 +57,9 @@
      }
     ],
     "ref": {
-     "bolsa": 2823.0,
-     "dolar": 5.6423,
-     "quando": "23/12"
+     "bolsa": 2828.0,
+     "dolar": 5.6463,
+     "quando": "24/12"
     }
    },
    "bolsa": {
@@ -79,8 +79,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1128.5,
-    "var": 1.94,
+    "valor": 1125.5,
+    "var": -0.27,
     "praca": "Vitória",
     "fontes": [
      {
@@ -93,8 +93,8 @@
      {
       "nome": "CCCV (via Campo Vivo)",
       "obs": "Arábica bebida rio, Vitória",
-      "valor": 1110.0,
-      "data": "22/12/2026",
+      "valor": 1104.0,
+      "data": "24/12/2026",
       "usada": true
      },
      {
