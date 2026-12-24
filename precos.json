@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T18:39:11Z",
+ "atualizadoEm": "2026-12-24T19:38:20Z",
  "dolar": {
   "valor": 5.6474,
   "var": 0.02,
@@ -79,14 +79,14 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1107.0,
-    "var": -0.27,
+    "valor": 1128.5,
+    "var": 1.94,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
-      "valor": 1104.0,
+      "valor": 1147.0,
       "data": "24/12/2026",
       "usada": true
      },
@@ -107,9 +107,9 @@
      }
     ],
     "ref": {
-     "bolsa": 280.4,
-     "dolar": 5.6423,
-     "quando": "23/12"
+     "bolsa": 295.45,
+     "dolar": 5.6463,
+     "quando": "24/12"
     }
    },
    "bolsa": {
@@ -193,7 +193,7 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.190,53/saca",
+      "obs": "Espírito Santo, R$ 1.190,13/saca",
       "valor": 19.84,
       "data": "24/12/2026",
       "usada": true
@@ -248,11 +248,11 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[ok]   Preço do Cacau: 1 valor(es)",
+  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
+  "[ok]   Campo Vivo: 2 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
-  "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
+  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
