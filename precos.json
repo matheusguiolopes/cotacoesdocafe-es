@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-24T11:39:47Z",
+ "atualizadoEm": "2026-12-24T12:46:12Z",
  "dolar": {
-  "valor": 5.6488,
-  "var": 0.04,
+  "valor": 5.6474,
+  "var": 0.02,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "24/12 08:38",
+  "data": "24/12 09:30",
   "fechAnterior": 5.6463
  },
  "produtos": [
@@ -66,11 +66,11 @@
     "nome": "Robusta Londres (jan/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 2919.0,
+    "valor": 2918.0,
     "fechAnterior": 2828.0,
-    "var": 3.22,
-    "data": "24/12 08:16",
-    "emReais": 989.33
+    "var": 3.18,
+    "data": "24/12 09:17",
+    "emReais": 988.75
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 294.4,
+    "valor": 293.0,
     "fechAnterior": 295.45,
-    "var": -0.36,
-    "data": "24/12 08:19",
-    "emReais": 2199.78
+    "var": -0.83,
+    "data": "24/12 09:25",
+    "emReais": 2188.77
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.22
+    "emReais": 30.21
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 48.3,
-    "var": 0.19,
+    "valor": 48.38,
+    "var": 0.17,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.217,29/saca",
-      "valor": 20.29,
+      "obs": "Espírito Santo, R$ 1.226,72/saca",
+      "valor": 20.45,
       "data": "24/12/2026",
       "usada": true
      },
@@ -227,17 +227,17 @@
      "dolar": 5.6463,
      "quando": "24/12"
     },
-    "saca": 2898.0
+    "saca": 2902.8
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5783.0,
+    "valor": 5774.0,
     "fechAnterior": 5730.0,
-    "var": 0.92,
-    "data": "24/12 08:19",
-    "emReais": 32.67
+    "var": 0.77,
+    "data": "24/12 09:24",
+    "emReais": 32.61
    }
   }
  ],
