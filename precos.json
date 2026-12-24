@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T17:35:46Z",
+ "atualizadoEm": "2026-12-24T18:39:11Z",
  "dolar": {
   "valor": 5.6474,
   "var": 0.02,
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 293.1,
+    "valor": 293.15,
     "fechAnterior": 295.45,
-    "var": -0.8,
-    "data": "24/12 14:15",
-    "emReais": 2189.52
+    "var": -0.78,
+    "data": "24/12 15:04",
+    "emReais": 2189.89
    }
   },
   {
@@ -233,11 +233,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5689.0,
+    "valor": 5692.0,
     "fechAnterior": 5730.0,
-    "var": -0.72,
-    "data": "24/12 14:15",
-    "emReais": 32.13
+    "var": -0.66,
+    "data": "24/12 15:04",
+    "emReais": 32.15
    }
   }
  ],
@@ -248,11 +248,11 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[ok]   Preço do Cacau: 1 valor(es)",
-  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
-  "[ok]   Campo Vivo: 2 valor(es)",
+  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
   "[ok]   Dólar: 1 valor(es)",
-  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
+  "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
