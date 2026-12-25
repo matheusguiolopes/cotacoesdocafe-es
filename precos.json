@@ -1,11 +1,11 @@
 {
- "atualizadoEm": "2026-12-24T22:10:11Z",
+ "atualizadoEm": "2026-12-25T10:39:49Z",
  "dolar": {
   "valor": 5.642,
-  "var": -0.08,
+  "var": 0.0,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "24/12 19:05",
-  "fechAnterior": 5.6463
+  "data": "25/12 06:45",
+  "fechAnterior": 5.642
  },
  "produtos": [
   {
@@ -22,7 +22,7 @@
       "nome": "Agrolink",
       "obs": "15 praças do ES, tipo 7",
       "valor": 790.0,
-      "data": "24/12/2026",
+      "data": "25/12/2026",
       "usada": true
      },
      {
@@ -87,7 +87,7 @@
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
       "valor": 1147.0,
-      "data": "24/12/2026",
+      "data": "25/12/2026",
       "usada": true
      },
      {
@@ -117,8 +117,8 @@
     "unidade": "¢/lb",
     "casas": 2,
     "valor": 293.15,
-    "fechAnterior": 295.45,
-    "var": -0.78,
+    "fechAnterior": 293.15,
+    "var": 0.0,
     "data": "24/12 15:04",
     "emReais": 2187.8
    }
@@ -195,7 +195,7 @@
       "nome": "Preço do Cacau",
       "obs": "Espírito Santo, R$ 1.189,26/saca",
       "valor": 19.82,
-      "data": "24/12/2026",
+      "data": "25/12/2026",
       "usada": true
      },
      {
@@ -234,8 +234,8 @@
     "unidade": "US$/t",
     "casas": 0,
     "valor": 5692.0,
-    "fechAnterior": 5730.0,
-    "var": -0.66,
+    "fechAnterior": 5692.0,
+    "var": 0.0,
     "data": "24/12 15:04",
     "emReais": 32.11
    }
@@ -252,7 +252,7 @@
   "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
   "[ok]   Campo Vivo: 2 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
-  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
+  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 0 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
