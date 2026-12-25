@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-25T18:38:02Z",
+ "atualizadoEm": "2026-12-25T19:40:34Z",
  "dolar": {
   "valor": 5.6474,
   "var": 0.1,
@@ -248,9 +248,9 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[ok]   Preço do Cacau: 1 valor(es)",
-  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
-  "[ok]   Campo Vivo: 2 valor(es)",
+  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
   "[ok]   Dólar: 1 valor(es)",
   "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
