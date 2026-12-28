@@ -1,11 +1,11 @@
 {
- "atualizadoEm": "2026-12-25T22:10:52Z",
+ "atualizadoEm": "2026-12-28T10:47:12Z",
  "dolar": {
   "valor": 5.6436,
-  "var": 0.03,
+  "var": 0.0,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "25/12 19:10",
-  "fechAnterior": 5.642
+  "data": "28/12 07:00",
+  "fechAnterior": 5.6436
  },
  "produtos": [
   {
@@ -22,7 +22,7 @@
       "nome": "Agrolink",
       "obs": "15 praças do ES, tipo 7",
       "valor": 790.0,
-      "data": "25/12/2026",
+      "data": "28/12/2026",
       "usada": true
      },
      {
@@ -87,7 +87,7 @@
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
       "valor": 1147.0,
-      "data": "25/12/2026",
+      "data": "28/12/2026",
       "usada": true
      },
      {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 293.15,
+    "valor": 293.4,
     "fechAnterior": 293.15,
-    "var": 0.0,
+    "var": 0.09,
     "data": "24/12 15:04",
-    "emReais": 2188.42
+    "emReais": 2190.29
    }
   },
   {
@@ -180,23 +180,23 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 48.06,
-    "var": -0.04,
+    "valor": 19.87,
+    "var": -58.66,
     "praca": "ES",
     "fontes": [
+     {
+      "nome": "Preço do Cacau",
+      "obs": "Espírito Santo, R$ 1.191,97/saca",
+      "valor": 19.87,
+      "data": "28/12/2026",
+      "usada": true
+     },
      {
       "nome": "Agrolink",
       "obs": "Linhares, R$ 1144,70/arroba",
       "valor": 76.31,
       "data": "18/12/2026",
-      "usada": true
-     },
-     {
-      "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.189,26/saca",
-      "valor": 19.82,
-      "data": "25/12/2026",
-      "usada": true
+      "usada": false
      },
      {
       "nome": "Agrolink",
@@ -213,31 +213,24 @@
       "data": "11/12/2026",
       "ref": true,
       "usada": false
-     },
-     {
-      "data": "27/11/2026",
-      "nome": "Erasmo Agro",
-      "obs": "Cacau, R$/kg",
-      "usada": false,
-      "valor": 16.75
      }
     ],
     "ref": {
-     "bolsa": 5730.0,
-     "dolar": 5.6463,
-     "quando": "24/12"
+     "bolsa": 5692.0,
+     "dolar": 5.6436,
+     "quando": "28/12"
     },
-    "saca": 2883.6
+    "saca": 1192.2
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5692.0,
+    "valor": 5700.0,
     "fechAnterior": 5692.0,
-    "var": 0.0,
+    "var": 0.14,
     "data": "24/12 15:04",
-    "emReais": 32.12
+    "emReais": 32.17
    }
   }
  ],
@@ -248,9 +241,9 @@
   "[erro] Notícias Agrícolas conilon (CCCV/Cooabriel): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Cepea (referência): HTTPError: HTTP Error 403: Forbidden",
   "[erro] Notícias Agrícolas cacau (Mercado do Cacau): HTTPError: HTTP Error 403: Forbidden",
-  "[erro] Preço do Cacau: URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Erasmo Agro (pimenta Painel do Produtor, cacau): URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "[erro] Campo Vivo: URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "[ok]   Preço do Cacau: 1 valor(es)",
+  "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
+  "[ok]   Campo Vivo: 2 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 0 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
