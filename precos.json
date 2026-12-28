@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-28T14:51:02Z",
+ "atualizadoEm": "2026-12-28T15:42:56Z",
  "dolar": {
-  "valor": 5.6818,
-  "var": 0.68,
+  "valor": 5.6746,
+  "var": 0.55,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "28/12 11:50",
+  "data": "28/12 12:42",
   "fechAnterior": 5.6436
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2828.0,
     "var": 3.18,
     "data": "24/12 09:17",
-    "emReais": 994.77
+    "emReais": 993.51
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 288.9,
+    "valor": 286.9,
     "fechAnterior": 293.15,
-    "var": -1.45,
-    "data": "28/12 11:30",
-    "emReais": 2171.29
+    "var": -2.13,
+    "data": "28/12 12:22",
+    "emReais": 2153.53
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.4
+    "emReais": 30.36
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,23 +180,23 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 19.34,
-    "var": -2.67,
+    "valor": 49.41,
+    "var": 155.48,
     "praca": "ES",
     "fontes": [
+     {
+      "nome": "Agrolink",
+      "obs": "Linhares, R$ 1192,01/arroba",
+      "valor": 79.47,
+      "data": "28/12/2026",
+      "usada": true
+     },
      {
       "nome": "Preço do Cacau",
       "obs": "Espírito Santo, R$ 1.160,35/saca",
       "valor": 19.34,
       "data": "28/12/2026",
       "usada": true
-     },
-     {
-      "nome": "Agrolink",
-      "obs": "Linhares, R$ 1144,70/arroba",
-      "valor": 76.31,
-      "data": "18/12/2026",
-      "usada": false
      },
      {
       "nome": "Agrolink",
@@ -220,17 +220,17 @@
      "dolar": 5.6436,
      "quando": "28/12"
     },
-    "saca": 1160.4
+    "saca": 2964.6
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5666.0,
+    "valor": 5627.0,
     "fechAnterior": 5692.0,
-    "var": -0.46,
-    "data": "28/12 11:31",
-    "emReais": 32.19
+    "var": -1.14,
+    "data": "28/12 12:22",
+    "emReais": 31.93
    }
   }
  ],
