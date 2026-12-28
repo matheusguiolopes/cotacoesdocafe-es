@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-28T10:47:12Z",
+ "atualizadoEm": "2026-12-28T11:41:47Z",
  "dolar": {
-  "valor": 5.6436,
-  "var": 0.0,
+  "valor": 5.6515,
+  "var": 0.14,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "28/12 07:00",
+  "data": "28/12 08:38",
   "fechAnterior": 5.6436
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2828.0,
     "var": 3.18,
     "data": "24/12 09:17",
-    "emReais": 988.08
+    "emReais": 989.46
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 293.15,
     "var": 0.09,
     "data": "24/12 15:04",
-    "emReais": 2190.29
+    "emReais": 2193.35
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.19
+    "emReais": 30.24
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -230,7 +230,7 @@
     "fechAnterior": 5692.0,
     "var": 0.14,
     "data": "24/12 15:04",
-    "emReais": 32.17
+    "emReais": 32.21
    }
   }
  ],
@@ -245,7 +245,7 @@
   "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
   "[ok]   Campo Vivo: 2 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
-  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 0 valor(es)",
+  "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
