@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-28T11:41:47Z",
+ "atualizadoEm": "2026-12-28T12:48:38Z",
  "dolar": {
-  "valor": 5.6515,
-  "var": 0.14,
+  "valor": 5.6773,
+  "var": 0.6,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "28/12 08:38",
+  "data": "28/12 09:48",
   "fechAnterior": 5.6436
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2828.0,
     "var": 3.18,
     "data": "24/12 09:17",
-    "emReais": 989.46
+    "emReais": 993.98
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 293.15,
     "var": 0.09,
     "data": "24/12 15:04",
-    "emReais": 2193.35
+    "emReais": 2203.36
    }
   },
   {
@@ -129,8 +129,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 24.9,
-    "var": 4.84,
+    "valor": 24.4,
+    "var": -2.01,
     "praca": "ES",
     "fontes": [
      {
@@ -143,8 +143,8 @@
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 25.3,
-      "data": "24/12/2026",
+      "valor": 24.3,
+      "data": "28/12/2026",
       "usada": true
      },
      {
@@ -158,8 +158,8 @@
     ],
     "ref": {
      "bolsa": 5350.0,
-     "dolar": 5.6463,
-     "quando": "24/12"
+     "dolar": 5.6436,
+     "quando": "28/12"
     }
    },
    "bolsa": {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.24
+    "emReais": 30.37
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -186,7 +186,7 @@
     "fontes": [
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.191,97/saca",
+      "obs": "Espírito Santo, R$ 1.192,01/saca",
       "valor": 19.87,
       "data": "28/12/2026",
       "usada": true
@@ -230,7 +230,7 @@
     "fechAnterior": 5692.0,
     "var": 0.14,
     "data": "24/12 15:04",
-    "emReais": 32.21
+    "emReais": 32.36
    }
   }
  ],
@@ -245,7 +245,7 @@
   "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
   "[ok]   Campo Vivo: 2 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
-  "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
+  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 0 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
