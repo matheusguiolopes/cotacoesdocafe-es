@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-28T15:42:56Z",
+ "atualizadoEm": "2026-12-28T16:43:51Z",
  "dolar": {
-  "valor": 5.6746,
-  "var": 0.55,
+  "valor": 5.6736,
+  "var": 0.53,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "28/12 12:42",
+  "data": "28/12 13:43",
   "fechAnterior": 5.6436
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2828.0,
     "var": 3.18,
     "data": "24/12 09:17",
-    "emReais": 993.51
+    "emReais": 993.33
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 286.9,
+    "valor": 286.1,
     "fechAnterior": 293.15,
-    "var": -2.13,
-    "data": "28/12 12:22",
-    "emReais": 2153.53
+    "var": -2.4,
+    "data": "28/12 13:23",
+    "emReais": 2147.14
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.36
+    "emReais": 30.35
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 49.41,
-    "var": 155.48,
+    "valor": 49.49,
+    "var": 0.16,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.160,35/saca",
-      "valor": 19.34,
+      "obs": "Espírito Santo, R$ 1.171,00/saca",
+      "valor": 19.52,
       "data": "28/12/2026",
       "usada": true
      },
@@ -220,17 +220,17 @@
      "dolar": 5.6436,
      "quando": "28/12"
     },
-    "saca": 2964.6
+    "saca": 2969.4
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5627.0,
+    "valor": 5662.0,
     "fechAnterior": 5692.0,
-    "var": -1.14,
-    "data": "28/12 12:22",
-    "emReais": 31.93
+    "var": -0.53,
+    "data": "28/12 13:23",
+    "emReais": 32.12
    }
   }
  ],
@@ -245,7 +245,7 @@
   "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
   "[ok]   Campo Vivo: 2 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
-  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 0 valor(es)",
+  "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
