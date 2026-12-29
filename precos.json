@@ -1,11 +1,11 @@
 {
- "atualizadoEm": "2026-12-28T21:31:51Z",
+ "atualizadoEm": "2026-12-29T10:44:53Z",
  "dolar": {
-  "valor": 5.6805,
-  "var": 0.65,
+  "valor": 5.6796,
+  "var": 0.03,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "28/12 18:30",
-  "fechAnterior": 5.6436
+  "data": "29/12 07:00",
+  "fechAnterior": 5.678
  },
  "produtos": [
   {
@@ -22,7 +22,7 @@
       "nome": "Agrolink",
       "obs": "15 praças do ES, tipo 7",
       "valor": 790.0,
-      "data": "28/12/2026",
+      "data": "29/12/2026",
       "usada": true
      },
      {
@@ -70,7 +70,7 @@
     "fechAnterior": 2828.0,
     "var": 3.18,
     "data": "24/12 09:17",
-    "emReais": 994.54
+    "emReais": 994.38
    }
   },
   {
@@ -87,7 +87,7 @@
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
       "valor": 1147.0,
-      "data": "28/12/2026",
+      "data": "29/12/2026",
       "usada": true
      },
      {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 287.6,
-    "fechAnterior": 293.15,
-    "var": -1.89,
-    "data": "28/12 15:29",
-    "emReais": 2161.02
+    "valor": 286.85,
+    "fechAnterior": 287.8,
+    "var": -0.33,
+    "data": "29/12 07:24",
+    "emReais": 2155.05
    }
   },
   {
@@ -129,23 +129,23 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 25.0,
-    "var": 2.46,
+    "valor": 24.3,
+    "var": -2.8,
     "praca": "ES",
     "fontes": [
+     {
+      "nome": "Painel do Produtor",
+      "obs": "Média Vitória (via Erasmo Agro)",
+      "valor": 24.3,
+      "data": "29/12/2026",
+      "usada": true
+     },
      {
       "nome": "Campo Vivo",
       "obs": "Pimenta-do-reino ES",
       "valor": 24.5,
       "data": "21/12/2026",
-      "usada": true
-     },
-     {
-      "nome": "Painel do Produtor",
-      "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 25.5,
-      "data": "28/12/2026",
-      "usada": true
+      "usada": false
      },
      {
       "nome": "Cooabriel",
@@ -158,8 +158,8 @@
     ],
     "ref": {
      "bolsa": 5350.0,
-     "dolar": 5.6436,
-     "quando": "28/12"
+     "dolar": 5.678,
+     "quando": "29/12"
     }
    },
    "bolsa": {
@@ -193,9 +193,9 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.180,62/saca",
+      "obs": "Espírito Santo, R$ 1.180,51/saca",
       "valor": 19.68,
-      "data": "28/12/2026",
+      "data": "29/12/2026",
       "usada": true
      },
      {
@@ -226,11 +226,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5647.0,
-    "fechAnterior": 5692.0,
-    "var": -0.79,
-    "data": "28/12 15:29",
-    "emReais": 32.08
+    "valor": 5532.0,
+    "fechAnterior": 5637.0,
+    "var": -1.86,
+    "data": "29/12 07:24",
+    "emReais": 31.42
    }
   }
  ],
@@ -245,7 +245,7 @@
   "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
   "[ok]   Campo Vivo: 2 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
-  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 0 valor(es)",
+  "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
