@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-29T11:40:13Z",
+ "atualizadoEm": "2026-12-29T12:47:14Z",
  "dolar": {
-  "valor": 5.6798,
-  "var": 0.03,
+  "valor": 5.6921,
+  "var": 0.25,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "29/12 08:08",
+  "data": "29/12 09:47",
   "fechAnterior": 5.678
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2918.0,
     "var": -0.93,
     "data": "29/12 07:04",
-    "emReais": 985.22
+    "emReais": 987.35
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 284.55,
+    "valor": 283.85,
     "fechAnterior": 287.8,
-    "var": -1.13,
-    "data": "29/12 08:20",
-    "emReais": 2137.84
+    "var": -1.37,
+    "data": "29/12 09:27",
+    "emReais": 2137.2
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.39
+    "emReais": 30.45
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,8 +180,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 49.58,
-    "var": 0.06,
+    "valor": 49.31,
+    "var": -0.54,
     "praca": "ES",
     "fontes": [
      {
@@ -193,8 +193,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.180,51/saca",
-      "valor": 19.68,
+      "obs": "Espírito Santo, R$ 1.149,21/saca",
+      "valor": 19.15,
       "data": "29/12/2026",
       "usada": true
      },
@@ -216,21 +216,21 @@
      }
     ],
     "ref": {
-     "bolsa": 5692.0,
-     "dolar": 5.6436,
-     "quando": "28/12"
+     "bolsa": 5637.0,
+     "dolar": 5.678,
+     "quando": "29/12"
     },
-    "saca": 2974.8
+    "saca": 2958.6
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5532.0,
+    "valor": 5526.0,
     "fechAnterior": 5637.0,
-    "var": -1.86,
-    "data": "29/12 08:20",
-    "emReais": 31.42
+    "var": -1.97,
+    "data": "29/12 09:27",
+    "emReais": 31.45
    }
   }
  ],
