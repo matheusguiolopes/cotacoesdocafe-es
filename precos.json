@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-29T20:37:40Z",
+ "atualizadoEm": "2026-12-29T21:34:13Z",
  "dolar": {
-  "valor": 5.6748,
-  "var": -0.06,
+  "valor": 5.6733,
+  "var": -0.08,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "29/12 17:36",
+  "data": "29/12 18:30",
   "fechAnterior": 5.678
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2918.0,
     "var": -3.15,
     "data": "29/12 14:20",
-    "emReais": 962.22
+    "emReais": 961.96
    }
   },
   {
@@ -120,7 +120,7 @@
     "fechAnterior": 287.8,
     "var": -2.0,
     "data": "29/12 15:29",
-    "emReais": 2117.2
+    "emReais": 2116.64
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.36
+    "emReais": 30.35
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -247,7 +247,7 @@
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
-  "[erro] IPC pimenta: TimeoutError: The read operation timed out",
+  "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
  ]
 }
