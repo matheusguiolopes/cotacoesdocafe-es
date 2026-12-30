@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-30T14:45:30Z",
+ "atualizadoEm": "2026-12-30T15:42:44Z",
  "dolar": {
-  "valor": 5.6753,
-  "var": 0.02,
+  "valor": 5.682,
+  "var": 0.14,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "30/12 11:45",
+  "data": "30/12 12:42",
   "fechAnterior": 5.6739
  },
  "produtos": [
@@ -70,7 +70,7 @@
     "fechAnterior": 2918.0,
     "var": -3.15,
     "data": "29/12 14:20",
-    "emReais": 962.3
+    "emReais": 963.44
    }
   },
   {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 282.25,
+    "valor": 280.0,
     "fechAnterior": 282.85,
-    "var": -0.21,
-    "data": "30/12 11:25",
-    "emReais": 2118.88
+    "var": -1.01,
+    "data": "30/12 12:22",
+    "emReais": 2104.47
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.36
+    "emReais": 30.4
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -226,11 +226,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5284.0,
+    "valor": 5279.0,
     "fechAnterior": 5526.0,
-    "var": -4.38,
-    "data": "30/12 11:25",
-    "emReais": 29.99
+    "var": -4.47,
+    "data": "30/12 12:22",
+    "emReais": 30.0
    }
   }
  ],
@@ -245,7 +245,7 @@
   "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
   "[ok]   Campo Vivo: 2 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
-  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 0 valor(es)",
+  "[erro] Bolsa Robusta Londres (jan/27) (ICE): HTTPError: HTTP Error 403: Forbidden",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
