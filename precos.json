@@ -1,11 +1,11 @@
 {
- "atualizadoEm": "2026-12-29T21:34:13Z",
+ "atualizadoEm": "2026-12-30T10:40:46Z",
  "dolar": {
-  "valor": 5.6733,
-  "var": -0.08,
+  "valor": 5.6537,
+  "var": -0.36,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "29/12 18:30",
-  "fechAnterior": 5.678
+  "data": "30/12 07:00",
+  "fechAnterior": 5.6739
  },
  "produtos": [
   {
@@ -22,7 +22,7 @@
       "nome": "Agrolink",
       "obs": "15 praças do ES, tipo 7",
       "valor": 800.0,
-      "data": "29/12/2026",
+      "data": "30/12/2026",
       "usada": true
      },
      {
@@ -70,7 +70,7 @@
     "fechAnterior": 2918.0,
     "var": -3.15,
     "data": "29/12 14:20",
-    "emReais": 961.96
+    "emReais": 958.64
    }
   },
   {
@@ -87,7 +87,7 @@
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
       "valor": 1144.0,
-      "data": "29/12/2026",
+      "data": "30/12/2026",
       "usada": true
      },
      {
@@ -116,11 +116,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 282.05,
-    "fechAnterior": 287.8,
-    "var": -2.0,
-    "data": "29/12 15:29",
-    "emReais": 2116.64
+    "valor": 281.05,
+    "fechAnterior": 282.85,
+    "var": -0.64,
+    "data": "30/12 07:20",
+    "emReais": 2101.85
    }
   },
   {
@@ -170,7 +170,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.35
+    "emReais": 30.25
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -193,9 +193,9 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.125,60/saca",
-      "valor": 18.76,
-      "data": "29/12/2026",
+      "obs": "Espírito Santo, R$ 1.126,79/saca",
+      "valor": 18.78,
+      "data": "30/12/2026",
       "usada": true
      },
      {
@@ -226,11 +226,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5488.0,
-    "fechAnterior": 5637.0,
-    "var": -2.64,
-    "data": "29/12 15:29",
-    "emReais": 31.14
+    "valor": 5458.0,
+    "fechAnterior": 5526.0,
+    "var": -1.23,
+    "data": "30/12 07:20",
+    "emReais": 30.86
    }
   }
  ],
@@ -245,7 +245,7 @@
   "[ok]   Erasmo Agro (pimenta Painel do Produtor, cacau): 1 valor(es)",
   "[ok]   Campo Vivo: 2 valor(es)",
   "[ok]   Dólar: 1 valor(es)",
-  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 1 valor(es)",
+  "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 0 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
   "[ok]   IPC pimenta: 1 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
