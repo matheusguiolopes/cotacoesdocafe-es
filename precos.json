@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-31T10:43:46Z",
+ "atualizadoEm": "2026-12-31T11:39:38Z",
  "dolar": {
   "valor": 5.7054,
   "var": 0.0,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "31/12 07:00",
+  "data": "31/12 07:58",
   "fechAnterior": 5.7054
  },
  "produtos": [
@@ -101,11 +101,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 282.05,
+    "valor": 282.55,
     "fechAnterior": 283.75,
-    "var": -0.6,
-    "data": "31/12 07:22",
-    "emReais": 2128.61
+    "var": -0.42,
+    "data": "31/12 08:18",
+    "emReais": 2132.39
    }
   },
   {
@@ -211,11 +211,11 @@
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5267.0,
+    "valor": 5217.0,
     "fechAnterior": 5321.0,
-    "var": -1.01,
-    "data": "31/12 07:23",
-    "emReais": 30.05
+    "var": -1.95,
+    "data": "31/12 08:19",
+    "emReais": 29.77
    }
   }
  ],
