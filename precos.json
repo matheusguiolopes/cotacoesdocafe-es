@@ -1,11 +1,11 @@
 {
- "atualizadoEm": "2026-12-30T21:33:10Z",
+ "atualizadoEm": "2026-12-31T10:43:46Z",
  "dolar": {
   "valor": 5.7054,
-  "var": 0.56,
+  "var": 0.0,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "30/12 18:30",
-  "fechAnterior": 5.6739
+  "data": "31/12 07:00",
+  "fechAnterior": 5.7054
  },
  "produtos": [
   {
@@ -22,7 +22,7 @@
       "nome": "Agrolink",
       "obs": "15 praças do ES, tipo 7",
       "valor": 800.0,
-      "data": "30/12/2026",
+      "data": "31/12/2026",
       "usada": true
      },
      {
@@ -31,21 +31,6 @@
       "valor": 800.0,
       "data": "24/12/2026",
       "usada": true
-     },
-     {
-      "data": "30/11/2026",
-      "nome": "Cepea/Esalq",
-      "obs": "Indicador robusta, tipo 6 (padrão acima do tipo 7, só referência)",
-      "usada": false,
-      "valor": 875.94,
-      "ref": true
-     },
-     {
-      "data": "30/11/2026",
-      "nome": "Cooabriel",
-      "obs": "São Gabriel da Palha, tipo 7 (mesmo valor de outra fonte, não contado duas vezes)",
-      "usada": false,
-      "valor": 835
      },
      {
       "nome": "Painel do Café",
@@ -87,7 +72,7 @@
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
       "valor": 1132.0,
-      "data": "30/12/2026",
+      "data": "31/12/2026",
       "usada": true
      },
      {
@@ -116,11 +101,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 283.6,
-    "fechAnterior": 282.85,
-    "var": 0.27,
-    "data": "30/12 15:29",
-    "emReais": 2140.31
+    "valor": 282.05,
+    "fechAnterior": 283.75,
+    "var": -0.6,
+    "data": "31/12 07:22",
+    "emReais": 2128.61
    }
   },
   {
@@ -180,8 +165,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 48.52,
-    "var": -0.25,
+    "valor": 48.51,
+    "var": -0.02,
     "praca": "ES",
     "fontes": [
      {
@@ -193,9 +178,9 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.054,43/saca",
-      "valor": 17.57,
-      "data": "30/12/2026",
+      "obs": "Espírito Santo, R$ 1.052,99/saca",
+      "valor": 17.55,
+      "data": "31/12/2026",
       "usada": true
      },
      {
@@ -216,21 +201,21 @@
      }
     ],
     "ref": {
-     "bolsa": 5526.0,
-     "dolar": 5.6739,
-     "quando": "30/12"
+     "bolsa": 5321.0,
+     "dolar": 5.7054,
+     "quando": "31/12"
     },
-    "saca": 2911.2
+    "saca": 2910.6
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5251.0,
-    "fechAnterior": 5526.0,
-    "var": -4.98,
-    "data": "30/12 15:29",
-    "emReais": 29.96
+    "valor": 5267.0,
+    "fechAnterior": 5321.0,
+    "var": -1.01,
+    "data": "31/12 07:23",
+    "emReais": 30.05
    }
   }
  ],
