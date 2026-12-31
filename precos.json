@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T11:39:38Z",
+ "atualizadoEm": "2026-12-31T12:44:43Z",
  "dolar": {
   "valor": 5.7054,
   "var": 0.0,
@@ -101,11 +101,11 @@
     "nome": "Arábica Nova York (mar/27)",
     "unidade": "¢/lb",
     "casas": 2,
-    "valor": 282.55,
+    "valor": 282.15,
     "fechAnterior": 283.75,
-    "var": -0.42,
-    "data": "31/12 08:18",
-    "emReais": 2132.39
+    "var": -0.56,
+    "data": "31/12 09:24",
+    "emReais": 2129.37
    }
   },
   {
@@ -114,15 +114,15 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 25.7,
-    "var": 5.46,
+    "valor": 23.0,
+    "var": -10.51,
     "praca": "ES",
     "fontes": [
      {
       "nome": "Painel do Produtor",
       "obs": "Média Vitória (via Erasmo Agro)",
-      "valor": 25.7,
-      "data": "30/12/2026",
+      "valor": 23.0,
+      "data": "31/12/2026",
       "usada": true
      },
      {
@@ -143,8 +143,8 @@
     ],
     "ref": {
      "bolsa": 5350.0,
-     "dolar": 5.6739,
-     "quando": "30/12"
+     "dolar": 5.7054,
+     "quando": "31/12"
     }
    },
    "bolsa": {
@@ -165,8 +165,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 48.51,
-    "var": -0.02,
+    "valor": 48.39,
+    "var": -0.25,
     "praca": "ES",
     "fontes": [
      {
@@ -178,8 +178,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.052,99/saca",
-      "valor": 17.55,
+      "obs": "Espírito Santo, R$ 1.038,62/saca",
+      "valor": 17.31,
       "data": "31/12/2026",
       "usada": true
      },
@@ -205,17 +205,17 @@
      "dolar": 5.7054,
      "quando": "31/12"
     },
-    "saca": 2910.6
+    "saca": 2903.4
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
-    "valor": 5217.0,
+    "valor": 5202.0,
     "fechAnterior": 5321.0,
-    "var": -1.95,
-    "data": "31/12 08:19",
-    "emReais": 29.77
+    "var": -2.24,
+    "data": "31/12 09:22",
+    "emReais": 29.68
    }
   }
  ],
