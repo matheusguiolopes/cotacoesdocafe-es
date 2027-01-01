@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2027-01-01T17:57:46Z",
+ "atualizadoEm": "2027-01-01T23:27:46Z",
  "dolar": {
   "valor": 5.7054,
   "var": 0.0,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "01/01 07:58",
+  "data": "01/01 19:10",
   "fechAnterior": 5.7054
  },
  "produtos": [
@@ -14,8 +14,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 800.0,
-    "var": 0.63,
+    "valor": 803.5,
+    "var": 0.44,
     "praca": "Norte/Noroeste do ES",
     "fontes": [
      {
@@ -28,9 +28,9 @@
      {
       "nome": "CCCV",
       "obs": "Vitória, tipo 7/8 (via Campo Vivo)",
-      "valor": 800.0,
-      "data": "24/12/2026",
-      "usada": false
+      "valor": 807.0,
+      "data": "01/01/2027",
+      "usada": true
      },
      {
       "nome": "Painel do Café",
@@ -43,8 +43,8 @@
     ],
     "ref": {
      "bolsa": 2918.0,
-     "dolar": 5.678,
-     "quando": "29/12"
+     "dolar": 5.7054,
+     "quando": "01/01"
     }
    },
    "bolsa": {
@@ -64,8 +64,8 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1137.0,
-    "var": 1.47,
+    "valor": 1358.5,
+    "var": 19.48,
     "praca": "Vitória",
     "fontes": [
      {
@@ -78,9 +78,9 @@
      {
       "nome": "CCCV (via Campo Vivo)",
       "obs": "Arábica bebida rio, Vitória",
-      "valor": 1104.0,
-      "data": "24/12/2026",
-      "usada": false
+      "valor": 1580.0,
+      "data": "01/01/2027",
+      "usada": true
      },
      {
       "nome": "Painel do Café",
