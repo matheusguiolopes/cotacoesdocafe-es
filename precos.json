@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-31T20:48:47Z",
+ "atualizadoEm": "2027-01-01T01:49:03Z",
  "dolar": {
   "valor": 5.7164,
   "var": 0.19,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "31/12 12:59",
+  "data": "31/12 20:18",
   "fechAnterior": 5.7054
  },
  "produtos": [
@@ -102,8 +102,8 @@
     "unidade": "¢/lb",
     "casas": 2,
     "valor": 281.45,
-    "fechAnterior": 283.75,
-    "var": -0.81,
+    "fechAnterior": 282.0,
+    "var": -0.2,
     "data": "31/12 15:29",
     "emReais": 2128.18
    }
@@ -165,8 +165,8 @@
    "unidade": "kg",
    "unidadeCurta": "/kg",
    "regional": {
-    "valor": 48.27,
-    "var": -0.25,
+    "valor": 48.26,
+    "var": -0.02,
     "praca": "ES",
     "fontes": [
      {
@@ -178,8 +178,8 @@
      },
      {
       "nome": "Preço do Cacau",
-      "obs": "Espírito Santo, R$ 1.023,59/saca",
-      "valor": 17.06,
+      "obs": "Espírito Santo, R$ 1.023,22/saca",
+      "valor": 17.05,
       "data": "31/12/2026",
       "usada": true
      },
@@ -201,19 +201,19 @@
      }
     ],
     "ref": {
-     "bolsa": 5321.0,
+     "bolsa": 5161.0,
      "dolar": 5.7054,
      "quando": "31/12"
     },
-    "saca": 2896.2
+    "saca": 2895.6
    },
    "bolsa": {
     "nome": "Cacau Nova York (mar/27)",
     "unidade": "US$/t",
     "casas": 0,
     "valor": 5167.0,
-    "fechAnterior": 5321.0,
-    "var": -2.89,
+    "fechAnterior": 5161.0,
+    "var": 0.12,
     "data": "31/12 15:29",
     "emReais": 29.54
    }
