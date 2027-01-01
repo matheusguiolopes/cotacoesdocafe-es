@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2027-01-01T01:49:03Z",
+ "atualizadoEm": "2027-01-01T17:57:46Z",
  "dolar": {
-  "valor": 5.7164,
-  "var": 0.19,
+  "valor": 5.7054,
+  "var": 0.0,
   "fonte": "Yahoo Finance (USD/BRL)",
-  "data": "31/12 20:18",
+  "data": "01/01 07:58",
   "fechAnterior": 5.7054
  },
  "produtos": [
@@ -22,7 +22,7 @@
       "nome": "Agrolink",
       "obs": "15 praças do ES, tipo 7",
       "valor": 800.0,
-      "data": "31/12/2026",
+      "data": "01/01/2027",
       "usada": true
      },
      {
@@ -30,7 +30,7 @@
       "obs": "Vitória, tipo 7/8 (via Campo Vivo)",
       "valor": 800.0,
       "data": "24/12/2026",
-      "usada": true
+      "usada": false
      },
      {
       "nome": "Painel do Café",
@@ -55,7 +55,7 @@
     "fechAnterior": 2918.0,
     "var": -3.15,
     "data": "29/12 14:20",
-    "emReais": 969.27
+    "emReais": 967.41
    }
   },
   {
@@ -64,15 +64,15 @@
    "unidade": "sc",
    "unidadeCurta": "/saca",
    "regional": {
-    "valor": 1120.5,
-    "var": 0.22,
+    "valor": 1137.0,
+    "var": 1.47,
     "praca": "Vitória",
     "fontes": [
      {
       "nome": "Agrolink",
       "obs": "Vitória, bebida rio",
       "valor": 1137.0,
-      "data": "31/12/2026",
+      "data": "01/01/2027",
       "usada": true
      },
      {
@@ -80,7 +80,7 @@
       "obs": "Arábica bebida rio, Vitória",
       "valor": 1104.0,
       "data": "24/12/2026",
-      "usada": true
+      "usada": false
      },
      {
       "nome": "Painel do Café",
@@ -92,9 +92,9 @@
      }
     ],
     "ref": {
-     "bolsa": 283.75,
+     "bolsa": 282.0,
      "dolar": 5.7054,
-     "quando": "31/12"
+     "quando": "01/01"
     }
    },
    "bolsa": {
@@ -105,7 +105,7 @@
     "fechAnterior": 282.0,
     "var": -0.2,
     "data": "31/12 15:29",
-    "emReais": 2128.18
+    "emReais": 2124.08
    }
   },
   {
@@ -155,7 +155,7 @@
     "var": 0.93,
     "data": "11/12",
     "fechAnterior": 5350.0,
-    "emReais": 30.58
+    "emReais": 30.52
    },
    "nota": "Pimenta não é negociada em bolsa. Referência: preço de exportação (IPC)."
   },
@@ -180,7 +180,7 @@
       "nome": "Preço do Cacau",
       "obs": "Espírito Santo, R$ 1.023,22/saca",
       "valor": 17.05,
-      "data": "31/12/2026",
+      "data": "01/01/2027",
       "usada": true
      },
      {
@@ -215,7 +215,7 @@
     "fechAnterior": 5161.0,
     "var": 0.12,
     "data": "31/12 15:29",
-    "emReais": 29.54
+    "emReais": 29.48
    }
   }
  ],
@@ -232,7 +232,7 @@
   "[ok]   Dólar: 1 valor(es)",
   "[ok]   Bolsa Robusta Londres (jan/27) (ICE): 0 valor(es)",
   "[ok]   Bolsa Arábica Nova York (mar/27) (Yahoo): 1 valor(es)",
-  "[ok]   IPC pimenta: 1 valor(es)",
+  "[ok]   IPC pimenta: 0 valor(es)",
   "[ok]   Bolsa Cacau Nova York (mar/27) (Yahoo): 1 valor(es)"
  ]
 }
